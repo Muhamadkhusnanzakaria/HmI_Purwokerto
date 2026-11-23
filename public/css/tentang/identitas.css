@@ -1,0 +1,328 @@
+/* ========================================
+   IDENTITAS HMI CABANG PURWOKERTO
+======================================== */
+
+.about-identity {
+    position: relative;
+    padding: 90px 0;
+    background: #f5f8f5;
+    overflow: hidden;
+}
+
+.identity-container {
+    width: min(1200px, 92%);
+    margin-inline: auto;
+}
+
+/* Heading */
+
+.identity-heading {
+    max-width: 760px;
+    margin-bottom: 48px;
+}
+
+.identity-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #28764c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.identity-heading h2 {
+    margin-bottom: 18px;
+    color: #173c2b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.identity-heading h2 span {
+    display: block;
+    color: #36875a;
+}
+
+.identity-heading > p {
+    max-width: 690px;
+    color: #68766d;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Main layout */
+
+.identity-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: stretch;
+    gap: 56px;
+}
+
+/* Visual panel */
+
+.identity-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 480px;
+    padding: 40px 30px;
+    background: #173c2b;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.identity-visual-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.13;
+    background-image:
+        linear-gradient(
+            45deg,
+            transparent 46%,
+            #ffffff 47%,
+            #ffffff 49%,
+            transparent 50%
+        );
+    background-size: 38px 38px;
+    pointer-events: none;
+}
+
+.identity-logo-wrapper {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 230px;
+    height: 230px;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.16);
+}
+
+.identity-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.identity-logo-fallback {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #173c2b;
+}
+
+.identity-logo-fallback span {
+    font-size: 58px;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.identity-logo-fallback small {
+    max-width: 140px;
+    margin-top: 5px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.identity-visual-caption {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 34px;
+}
+
+.identity-caption-line {
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: #9bd3ad;
+}
+
+.identity-visual-caption p {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Identity list */
+
+.identity-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.identity-item {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid #dce6de;
+}
+
+.identity-item:first-child {
+    padding-top: 0;
+}
+
+.identity-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.identity-item-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: #28764c;
+    background: #e4f0e6;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.identity-item-content h3 {
+    margin-bottom: 9px;
+    color: #173c2b;
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.identity-item-content p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Closing statement */
+
+.identity-closing {
+    margin-top: 45px;
+    padding: 25px 30px;
+    background: #ffffff;
+    border-left: 4px solid #36875a;
+    border-radius: 0 12px 12px 0;
+}
+
+.identity-closing p {
+    color: #345542;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.identity-closing p span {
+    margin-right: 6px;
+    color: #36875a;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .about-identity {
+        padding: 72px 0;
+    }
+
+    .identity-layout {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .identity-visual {
+        min-height: 380px;
+    }
+
+    .identity-logo-wrapper {
+        width: 190px;
+        height: 190px;
+    }
+
+    .identity-content {
+        gap: 0;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .about-identity {
+        padding: 58px 0;
+    }
+
+    .identity-heading {
+        margin-bottom: 32px;
+    }
+
+    .identity-heading h2 {
+        font-size: 30px;
+    }
+
+    .identity-heading > p {
+        font-size: 14px;
+    }
+
+    .identity-visual {
+        min-height: 320px;
+        padding: 30px 20px;
+        border-radius: 16px;
+    }
+
+    .identity-logo-wrapper {
+        width: 165px;
+        height: 165px;
+        padding: 17px;
+    }
+
+    .identity-visual-caption {
+        margin-top: 25px;
+    }
+
+    .identity-item {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: 14px;
+        padding: 22px 0;
+    }
+
+    .identity-item-number {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+    }
+
+    .identity-item-content h3 {
+        font-size: 16px;
+    }
+
+    .identity-item-content p {
+        font-size: 13px;
+    }
+
+    .identity-closing {
+        margin-top: 32px;
+        padding: 20px;
+    }
+
+    .identity-closing p {
+        font-size: 15px;
+    }
+}

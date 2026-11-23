@@ -1,0 +1,270 @@
+/* ========================================
+   AGENDA HERO
+   HMI CABANG PURWOKERTO DIGITAL HUB
+======================================== */
+
+.agenda-hero {
+    position: relative;
+    min-height: 570px;
+    overflow: hidden;
+    background: #123d2c;
+    color: #ffffff;
+}
+
+.agenda-hero-background {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 38, 27, 0.97) 0%,
+            rgba(10, 38, 27, 0.89) 48%,
+            rgba(10, 38, 27, 0.55) 100%
+        ),
+        url("https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=2000&q=85")
+        center 45% / cover no-repeat;
+
+    transform: scale(1.02);
+}
+
+.agenda-hero-container {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    max-width: 1440px;
+    min-height: 570px;
+    margin: 0 auto;
+    padding: 35px 7% 25px;
+    box-sizing: border-box;
+}
+
+/* Breadcrumb */
+
+.agenda-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+}
+
+.agenda-breadcrumb a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.agenda-breadcrumb a:hover {
+    color: #d9c17b;
+}
+
+.agenda-breadcrumb span:last-child {
+    color: #d9c17b;
+}
+
+/* Hero Content */
+
+.agenda-hero-content {
+    max-width: 850px;
+    padding: 65px 0 75px;
+}
+
+.agenda-hero-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+    color: #d9c17b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.agenda-label-line {
+    display: inline-block;
+    width: 35px;
+    height: 2px;
+    background: #d9c17b;
+}
+
+.agenda-hero-content h1 {
+    margin: 0 0 25px;
+
+    color: #ffffff;
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+.agenda-hero-content h1 span {
+    display: block;
+    margin-top: 8px;
+    color: #d9c17b;
+}
+
+.agenda-hero-content p {
+    max-width: 640px;
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Button */
+
+.agenda-hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    margin-top: 32px;
+    padding: 15px 21px;
+
+    border: 1px solid #d9c17b;
+    border-radius: 5px;
+
+    background: #d9c17b;
+    color: #123d2c;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.agenda-hero-button span {
+    font-size: 17px;
+}
+
+.agenda-hero-button:hover {
+    transform: translateY(-3px);
+    background: transparent;
+    color: #ffffff;
+}
+
+/* Bottom Information */
+
+.agenda-hero-bottom {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.agenda-hero-bottom-line {
+    display: block;
+    width: 50px;
+    height: 1px;
+    background: rgba(217, 193, 123, 0.7);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 768px) {
+    .agenda-hero,
+    .agenda-hero-container {
+        min-height: 530px;
+    }
+
+    .agenda-hero-container {
+        padding: 30px 6% 24px;
+    }
+
+    .agenda-hero-content {
+        padding: 55px 0 60px;
+    }
+
+    .agenda-hero-content h1 {
+        font-size: clamp(36px, 6vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .agenda-hero-content p {
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+    .agenda-hero,
+    .agenda-hero-container {
+        min-height: 500px;
+    }
+
+    .agenda-hero-container {
+        padding: 25px 22px 22px;
+    }
+
+    .agenda-hero-background {
+        background-position: 58% center;
+    }
+
+    .agenda-hero-content {
+        padding: 45px 0;
+    }
+
+    .agenda-hero-label {
+        gap: 9px;
+        margin-bottom: 20px;
+        font-size: 9px;
+        letter-spacing: 1.4px;
+    }
+
+    .agenda-label-line {
+        width: 25px;
+    }
+
+    .agenda-hero-content h1 {
+        margin-bottom: 20px;
+        font-size: 36px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+    }
+
+    .agenda-hero-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .agenda-hero-button {
+        gap: 18px;
+        margin-top: 25px;
+        padding: 14px 17px;
+        font-size: 11px;
+    }
+
+    .agenda-hero-bottom {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .agenda-hero-bottom-line {
+        width: 25px;
+    }
+}

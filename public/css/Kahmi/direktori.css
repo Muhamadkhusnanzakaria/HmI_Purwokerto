@@ -1,0 +1,850 @@
+/* =========================================
+   KAHMI - DIREKTORI ALUMNI
+========================================= */
+
+.kahmi-directory {
+    padding: 100px 0;
+    background: #f7f8f5;
+    color: #193f31;
+}
+
+.kahmi-directory [hidden] {
+    display: none !important;
+}
+
+.kahmi-directory-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.kahmi-directory-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.kahmi-directory-eyebrow {
+    display: inline-block;
+    color: #8b987f;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.kahmi-directory-heading h2 {
+    margin: 17px 0 15px;
+    color: #173f30;
+    font-size: clamp(38px, 4.5vw, 55px);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -1.8px;
+}
+
+.kahmi-directory-heading h2 span {
+    color: #839681;
+}
+
+.kahmi-directory-heading > div:first-child > p {
+    max-width: 600px;
+    margin: 0;
+    color: #728076;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.kahmi-directory-counter {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    padding: 17px 21px;
+    background: #fff;
+    border: 1px solid #e4e9e1;
+}
+
+.kahmi-counter-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #e6ddba;
+    background: #204a37;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.kahmi-directory-counter > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.kahmi-directory-counter strong {
+    color: #1c4634;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.kahmi-directory-counter > div > span {
+    color: #7a867c;
+    font-size: 10px;
+}
+
+/* Search and filter */
+
+.kahmi-directory-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.kahmi-directory-search {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    height: 58px;
+    padding: 0 18px;
+    background: #fff;
+    border: 1px solid #e1e7de;
+    transition: border-color 0.2s ease;
+}
+
+.kahmi-directory-search:focus-within {
+    border-color: #547b60;
+}
+
+.kahmi-search-icon {
+    margin-right: 13px;
+    color: #6f8a72;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.kahmi-directory-search input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    color: #214635;
+    background: transparent;
+    border: 0;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.kahmi-directory-search input::placeholder {
+    color: #9aa49a;
+}
+
+.kahmi-directory-search button {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    color: #57705d;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.kahmi-directory-filter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 15px;
+    background: #fff;
+    border: 1px solid #e1e7de;
+}
+
+.kahmi-directory-filter label {
+    color: #879287;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.kahmi-directory-filter select {
+    width: 100%;
+    padding: 0;
+    color: #214635;
+    background: transparent;
+    border: 0;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Information note */
+
+.kahmi-directory-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding: 16px 18px;
+    background: #f0f1e8;
+    border: 1px solid #e6e7d9;
+}
+
+.kahmi-directory-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    color: #7f754d;
+    border: 1px solid #b5a779;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.kahmi-directory-information p {
+    margin: 0;
+    color: #73796c;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* Alumni grid */
+
+.kahmi-directory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.kahmi-alumni-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e5e9e2;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.kahmi-alumni-card:hover {
+    transform: translateY(-5px);
+    border-color: #d0ddcf;
+    box-shadow: 0 16px 35px rgba(25, 63, 47, 0.07);
+}
+
+.kahmi-alumni-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.kahmi-alumni-category {
+    color: #7c8b79;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.kahmi-alumni-status {
+    padding: 5px 7px;
+    color: #897b50;
+    background: #f5f1df;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.kahmi-alumni-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 78px;
+    margin: 27px 0 20px;
+    color: #f1e8c8;
+    background: #254d3a;
+    border: 5px solid #eaf0e8;
+    border-radius: 50%;
+}
+
+.kahmi-alumni-avatar span {
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.kahmi-avatar-business {
+    background: #526b53;
+}
+
+.kahmi-avatar-law {
+    background: #455b48;
+}
+
+.kahmi-avatar-technology {
+    background: #315747;
+}
+
+.kahmi-alumni-information h3 {
+    margin: 0 0 8px;
+    color: #1d4433;
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.kahmi-alumni-profession {
+    margin: 0 0 13px;
+    color: #9a8752;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.kahmi-alumni-description {
+    margin: 0 0 24px;
+    color: #788379;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.kahmi-alumni-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #e9ece6;
+}
+
+.kahmi-alumni-card-footer > span {
+    color: #a0a89e;
+    font-size: 9px;
+}
+
+.kahmi-alumni-detail {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 0;
+    color: #315b43;
+    background: transparent;
+    border: 0;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+.kahmi-alumni-detail span {
+    font-size: 15px;
+    transition: transform 0.2s ease;
+}
+
+.kahmi-alumni-detail:hover span {
+    transform: translate(2px, -2px);
+}
+
+/* Empty state */
+
+.kahmi-directory-empty {
+    padding: 55px 20px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e5e9e2;
+}
+
+.kahmi-empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    color: #e7dfbf;
+    background: #254d3a;
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.kahmi-directory-empty h3 {
+    margin: 18px 0 10px;
+    color: #214735;
+    font-size: 20px;
+}
+
+.kahmi-directory-empty p {
+    margin: 0 0 20px;
+    color: #7b867d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.kahmi-directory-empty button {
+    padding: 12px 18px;
+    color: #fff;
+    background: #204a37;
+    border: 0;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Footer note */
+
+.kahmi-directory-footer-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #e1e6dd;
+}
+
+.kahmi-directory-footer-note > span {
+    flex-shrink: 0;
+    color: #8b987f;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.kahmi-directory-footer-note p {
+    margin: 0;
+    color: #879087;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+/* Modal */
+
+body.kahmi-modal-open {
+    overflow: hidden;
+}
+
+.kahmi-profile-modal {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.kahmi-profile-modal[hidden] {
+    display: none !important;
+}
+
+.kahmi-profile-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 32, 23, 0.72);
+    backdrop-filter: blur(4px);
+}
+
+.kahmi-profile-modal-content {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 420px);
+    padding: 40px 30px 30px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.18);
+}
+
+.kahmi-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    color: #385744;
+    background: transparent;
+    border: 0;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.kahmi-modal-label {
+    color: #8b987f;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.kahmi-modal-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin: 25px auto 18px;
+    color: #eee6c8;
+    background: #214a37;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.kahmi-profile-modal-content h3 {
+    margin: 0 0 12px;
+    color: #1b4432;
+    font-size: 22px;
+}
+
+.kahmi-profile-modal-content > p {
+    color: #748076;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.kahmi-modal-notice {
+    margin-top: 25px;
+    padding: 14px;
+    color: #77765f;
+    background: #f6f4e9;
+    font-size: 10px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+    .kahmi-directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kahmi-directory-heading {
+        align-items: flex-start;
+    }
+
+    .kahmi-directory-counter {
+        margin-top: 10px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .kahmi-directory {
+        padding: 75px 0;
+    }
+
+    .kahmi-directory-container {
+        width: calc(100% - 36px);
+    }
+
+    .kahmi-directory-heading {
+        flex-direction: column;
+        gap: 22px;
+        margin-bottom: 30px;
+    }
+
+    .kahmi-directory-heading h2 {
+        font-size: 38px;
+    }
+
+    .kahmi-directory-heading > div:first-child > p {
+        font-size: 12px;
+    }
+
+    .kahmi-directory-counter {
+        margin: 0;
+        padding: 13px 16px;
+    }
+
+    .kahmi-directory-toolbar {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .kahmi-directory-search {
+        height: 54px;
+        padding: 0 13px;
+    }
+
+    .kahmi-directory-filter {
+        min-height: 58px;
+    }
+
+    .kahmi-directory-information {
+        padding: 14px;
+    }
+
+    .kahmi-directory-information p {
+        font-size: 10px;
+    }
+
+    .kahmi-directory-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .kahmi-alumni-card {
+        padding: 21px;
+    }
+
+    .kahmi-alumni-avatar {
+        margin-top: 23px;
+    }
+
+    .kahmi-alumni-description {
+        margin-bottom: 20px;
+    }
+
+    .kahmi-directory-footer-note {
+        gap: 10px;
+    }
+
+    .kahmi-profile-modal-content {
+        padding: 35px 22px 25px;
+    }
+}
+
+
+/* ========================================
+   KAHMI ALUMNI DIRECTORY - DATABASE SYNC
+   ======================================== */
+
+/* Foto alumni dari database */
+.kahmi-directory-grid .kahmi-alumni-photo {
+    display: block;
+    width: 78px;
+    height: 78px;
+    margin: 27px 0 20px;
+    object-fit: cover;
+    border: 5px solid #eaf0e8;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+/* Placeholder foto / inisial nama */
+.kahmi-directory-grid .kahmi-alumni-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 78px;
+    height: 78px;
+    margin: 27px 0 20px;
+    color: #f1e8c8;
+    background: #254d3a;
+    border: 5px solid #eaf0e8;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+/* Konsistensi ukuran kartu */
+.kahmi-directory-grid .kahmi-alumni-card {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Nama alumni panjang */
+.kahmi-directory-grid .kahmi-alumni-information h3 {
+    overflow-wrap: anywhere;
+}
+
+/* Deskripsi lebih nyaman dibaca */
+.kahmi-directory-grid .kahmi-alumni-description {
+    overflow-wrap: anywhere;
+}
+
+/* Footer tetap berada di bagian bawah kartu */
+.kahmi-directory-grid .kahmi-alumni-card-footer {
+    margin-top: auto;
+}
+
+/* Pesan saat direktori kosong */
+.kahmi-directory-grid .kahmi-directory-empty {
+    grid-column: 1 / -1;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Pagination */
+.kahmi-directory-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .kahmi-directory-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Ponsel besar */
+@media (max-width: 800px) {
+    .kahmi-directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .kahmi-alumni-card {
+        padding: 18px;
+    }
+}
+
+/* Ponsel kecil */
+@media (max-width: 520px) {
+    .kahmi-directory-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .kahmi-directory-grid .kahmi-alumni-card {
+        padding: 20px;
+    }
+
+    .kahmi-profile-modal {
+        padding: 14px;
+    }
+
+    .kahmi-profile-modal-content {
+        width: 100%;
+        max-height: 90vh;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+}
+
+
+/* Ukuran foto pada kartu alumni */
+.kahmi-directory-grid .kahmi-alumni-photo {
+    width: 78px;
+    height: 78px;
+    max-width: 78px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* ==================================
+   KAHMI ALUMNI CAROUSEL
+   ================================== */
+
+.kahmi-directory-carousel {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.kahmi-carousel-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 8px 2px 20px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #a8bba9 #edf1eb;
+}
+
+.kahmi-carousel-track::-webkit-scrollbar {
+    height: 6px;
+}
+
+.kahmi-carousel-track::-webkit-scrollbar-track {
+    background: #edf1eb;
+    border-radius: 10px;
+}
+
+.kahmi-carousel-track::-webkit-scrollbar-thumb {
+    background: #a8bba9;
+    border-radius: 10px;
+}
+
+.kahmi-carousel-track .kahmi-alumni-card {
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 0;
+    min-height: 290px;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+/* Foto dibuat kecil dan konsisten */
+.kahmi-carousel-track .kahmi-alumni-photo,
+.kahmi-carousel-track .kahmi-alumni-avatar {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    max-width: 72px;
+    margin: 20px 0 16px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-sizing: border-box;
+}
+
+/* Navigasi carousel */
+.kahmi-carousel-navigation {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.kahmi-carousel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #dce6db;
+    border-radius: 50%;
+    background: #fff;
+    color: #254d3a;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+}
+
+.kahmi-carousel-button:hover {
+    background: #254d3a;
+    color: #fff;
+}
+
+.kahmi-carousel-button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .kahmi-carousel-track .kahmi-alumni-card {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+}
+
+/* Ponsel */
+@media (max-width: 560px) {
+    .kahmi-carousel-track {
+        gap: 14px;
+    }
+
+    .kahmi-carousel-track .kahmi-alumni-card {
+        flex-basis: 85%;
+        min-height: 270px;
+    }
+}
+
+

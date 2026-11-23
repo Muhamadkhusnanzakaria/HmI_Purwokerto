@@ -1,0 +1,190 @@
+/* ==================================
+   VISI, MISI, DAN NILAI DASAR
+================================== */
+
+.about-visimisi {
+    padding: 64px 0;
+    background: #f3f7f4;
+}
+
+.visimisi-container {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.visimisi-header {
+    max-width: 680px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.visimisi-label {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: #078557;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.visimisi-header h2 {
+    margin-bottom: 12px;
+
+    color: #10251d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+}
+
+.visimisi-header p {
+    color: #65716a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* GRID KARTU */
+
+.visimisi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* KARTU */
+
+.visimisi-card {
+    padding: 28px 25px;
+
+    background: #fff;
+    border: 1px solid #e4ece6;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(20, 50, 35, 0.04);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.visimisi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(20, 50, 35, 0.09);
+}
+
+/* IKON */
+
+.visimisi-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+
+    color: #087c50;
+    background: #e8f6ee;
+    border-radius: 12px;
+
+    font-size: 25px;
+}
+
+/* JUDUL DAN DESKRIPSI */
+
+.visimisi-card h3 {
+    margin-bottom: 12px;
+
+    color: #10251d;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.visimisi-card p,
+.visimisi-card li {
+    color: #647069;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* DAFTAR MISI */
+
+.visimisi-card ul {
+    display: grid;
+    gap: 10px;
+
+    margin: 0;
+    padding-left: 18px;
+}
+
+.visimisi-card li::marker {
+    color: #078557;
+}
+
+/* KARTU UNGGULAN */
+
+.visimisi-card-highlight {
+    background: #07553d;
+    border-color: #07553d;
+}
+
+.visimisi-card-highlight .visimisi-icon {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.13);
+}
+
+.visimisi-card-highlight h3 {
+    color: #fff;
+}
+
+.visimisi-card-highlight p {
+    color: #d5e9df;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .visimisi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .visimisi-card-highlight {
+        grid-column: 1 / -1;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .about-visimisi {
+        padding: 44px 0;
+    }
+
+    .visimisi-header {
+        margin-bottom: 25px;
+        text-align: left;
+    }
+
+    .visimisi-header h2 {
+        font-size: 28px;
+    }
+
+    .visimisi-header p {
+        font-size: 13px;
+    }
+
+    .visimisi-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .visimisi-card {
+        padding: 23px 20px;
+    }
+
+    .visimisi-card-highlight {
+        grid-column: auto;
+    }
+}

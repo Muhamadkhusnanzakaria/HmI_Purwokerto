@@ -1,0 +1,301 @@
+/* =====================================
+   SINERGI ANTAR KOMISARIAT
+===================================== */
+
+.commissariat-synergy {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #ffffff;
+    background: #052d22;
+    border-radius: 14px;
+}
+
+/* Background sementara */
+
+.synergy-background {
+    position: absolute;
+    z-index: -3;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 20%,
+            rgba(33, 128, 81, 0.45),
+            transparent 45%
+        ),
+        linear-gradient(
+            105deg,
+            #05281e 0%,
+            #073d2c 48%,
+            #0b4b34 100%
+        );
+}
+
+/* Lapisan untuk membantu keterbacaan teks */
+
+.synergy-overlay {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(3, 32, 23, 0.2) 0%,
+        rgba(3, 32, 23, 0.05) 55%,
+        rgba(3, 32, 23, 0.35) 100%
+    );
+}
+
+.synergy-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+
+    width: min(1200px, 92%);
+    min-height: 310px;
+    margin-inline: auto;
+}
+
+/* Teks */
+
+.synergy-content {
+    position: relative;
+    z-index: 2;
+    align-self: center;
+    padding: 38px 20px 38px 0;
+}
+
+.synergy-label {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #66e4b1;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.synergy-content h2 {
+    margin: 0 0 15px;
+
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 3.7vw, 45px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.8px;
+}
+
+.synergy-content h2 span {
+    color: #35cf94;
+}
+
+.synergy-content p {
+    max-width: 430px;
+    margin-bottom: 23px;
+
+    color: #d5e5dc;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Tombol */
+
+.synergy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+
+    min-height: 43px;
+    padding: 0 19px;
+
+    color: #ffffff;
+    background: #079b6b;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 750;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.synergy-button:hover {
+    background: #0bb982;
+    transform: translateY(-2px);
+}
+
+.synergy-button span {
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.synergy-button:hover span {
+    transform: translateX(4px);
+}
+
+/* Area visual sementara */
+
+.synergy-visual {
+    position: relative;
+    min-height: 310px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 65% 100%,
+            rgba(66, 154, 98, 0.42),
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(22, 93, 61, 0.5),
+            rgba(2, 36, 26, 0.2)
+        );
+}
+
+.synergy-visual::before,
+.synergy-visual::after {
+    position: absolute;
+    content: "";
+    border: 1px solid rgba(134, 224, 174, 0.13);
+    border-radius: 50%;
+}
+
+.synergy-visual::before {
+    width: 340px;
+    height: 340px;
+    top: -110px;
+    right: -30px;
+}
+
+.synergy-visual::after {
+    width: 260px;
+    height: 260px;
+    top: -60px;
+    right: 10px;
+}
+
+.synergy-visual-decoration {
+    position: absolute;
+    right: -30px;
+    bottom: -115px;
+
+    width: 430px;
+    height: 260px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(29, 124, 77, 0.3),
+        rgba(5, 53, 36, 0.05)
+    );
+
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-8deg);
+}
+
+.synergy-visual-caption {
+    position: absolute;
+    right: 25px;
+    bottom: 23px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #d3e9dc;
+    font-size: 10px;
+    letter-spacing: 0.4px;
+}
+
+.synergy-caption-line {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #39d79a;
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+    .synergy-container {
+        grid-template-columns: 1fr 0.75fr;
+        min-height: 280px;
+    }
+
+    .synergy-content {
+        padding-block: 30px;
+    }
+
+    .synergy-content h2 {
+        font-size: 34px;
+    }
+
+    .synergy-visual {
+        min-height: 280px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .commissariat-synergy {
+        border-radius: 10px;
+    }
+
+    .synergy-container {
+        grid-template-columns: 1fr;
+        width: 88%;
+    }
+
+    .synergy-content {
+        padding: 32px 0 25px;
+    }
+
+    .synergy-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .synergy-content h2 {
+        font-size: 34px;
+    }
+
+    .synergy-content p {
+        font-size: 12px;
+    }
+
+    .synergy-visual {
+        min-height: 115px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    .synergy-visual::before {
+        width: 230px;
+        height: 230px;
+    }
+
+    .synergy-visual::after {
+        width: 180px;
+        height: 180px;
+    }
+
+    .synergy-visual-caption {
+        right: 12px;
+        bottom: 12px;
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .synergy-button,
+    .synergy-button span {
+        transition: none !important;
+    }
+}

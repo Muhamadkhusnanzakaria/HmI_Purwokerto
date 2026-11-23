@@ -1,0 +1,1141 @@
+/* =========================================================
+   HMI CABANG PURWOKERTO DIGITAL HUB
+   HALAMAN MANAJEMEN DEPARTEMEN
+   ========================================================= */
+
+
+/* =========================================================
+   1. HEADER HALAMAN
+   ========================================================= */
+
+.department-page {
+    color: #19382f;
+}
+
+.department-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 26px;
+}
+
+.department-header-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.department-eyebrow {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #648276;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.department-header h1 {
+    margin: 0 0 9px;
+    color: #173e32;
+    font-size: 28px;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.department-header p {
+    max-width: 650px;
+    margin: 0;
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. TOMBOL
+   ========================================================= */
+
+.department-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 17px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.department-button-primary {
+    background: #174d3b;
+    border-color: #174d3b;
+    color: #ffffff;
+}
+
+.department-button-primary:hover {
+    background: #103c2e;
+    border-color: #103c2e;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.department-plus {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   3. NOTIFIKASI
+   ========================================================= */
+
+.department-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 20px;
+    padding: 14px 17px;
+    border: 1px solid;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.department-alert-success {
+    border-color: #cce7d2;
+    background: #f0f9f2;
+    color: #28643d;
+}
+
+.department-alert-danger {
+    border-color: #f0d2d2;
+    background: #fff5f5;
+    color: #a83c3c;
+}
+
+.department-alert-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 23px;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: #d9efde;
+    font-weight: 700;
+}
+
+.department-alert ul {
+    margin: 7px 0 0;
+    padding-left: 20px;
+}
+
+
+/* =========================================================
+   4. KARTU RINGKASAN
+   ========================================================= */
+
+.department-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.department-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 120px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e5ece7;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(25, 56, 47, 0.035);
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.department-summary-card:hover {
+    border-color: #d4e3d8;
+    box-shadow: 0 5px 16px rgba(25, 56, 47, 0.06);
+}
+
+.department-summary-icon {
+    display: flex;
+    flex: 0 0 48px;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #e9f3ed;
+    color: #245d46;
+    font-size: 22px;
+}
+
+.department-summary-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.department-summary-label {
+    color: #687970;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.department-summary-content strong {
+    margin: 5px 0;
+    color: #173e32;
+    font-size: 27px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.department-summary-content small {
+    color: #89968f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   5. KARTU DAFTAR DEPARTEMEN
+   ========================================================= */
+
+.department-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5ece7;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(25, 56, 47, 0.035);
+}
+
+.department-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 23px 25px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.department-card-header h2 {
+    margin: 0 0 6px;
+    color: #19382f;
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.department-card-header p {
+    margin: 0;
+    color: #829087;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.department-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: #edf5ef;
+    color: #285b44;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   6. TABEL DEPARTEMEN
+   ========================================================= */
+
+.department-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.department-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+.department-table thead th {
+    padding: 14px 17px;
+    background: #f7f9f7;
+    color: #748279;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+    border-bottom: 1px solid #e9eeea;
+}
+
+.department-table tbody td {
+    padding: 17px;
+    color: #4e6056;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.department-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.department-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.department-table tbody tr:hover {
+    background: #fbfdfb;
+}
+
+.department-column-number {
+    width: 55px;
+}
+
+.department-column-action {
+    width: 150px;
+}
+
+.department-name-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    min-width: 200px;
+}
+
+.department-row-icon {
+    display: flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #edf5ef;
+    color: #285b44;
+    font-size: 16px;
+}
+
+.department-name-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.department-name-content strong {
+    color: #244536;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.department-name-content small {
+    max-width: 260px;
+    color: #89958d;
+    font-size: 11px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.department-period {
+    display: inline-block;
+    max-width: 180px;
+    color: #52675b;
+    line-height: 1.7;
+}
+
+.department-member-number {
+    color: #244c39;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.department-member-label {
+    color: #839087;
+    font-size: 11px;
+}
+
+.department-order {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 7px;
+    border: 1px solid #e5ebe6;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #53675a;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   7. TOMBOL AKSI EDIT DAN HAPUS
+   ========================================================= */
+
+.department-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.department-actions form {
+    margin: 0;
+}
+
+.department-action-edit,
+.department-action-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 31px;
+    padding: 6px 10px;
+    border: 1px solid;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 650;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.department-action-edit {
+    border-color: #dce9df;
+    background: #f0f7f1;
+    color: #285b44;
+}
+
+.department-action-edit:hover {
+    border-color: #c6ddcc;
+    background: #e2f0e5;
+    color: #214b37;
+}
+
+.department-action-delete {
+    border-color: #f0dddd;
+    background: #fff6f5;
+    color: #b34444;
+}
+
+.department-action-delete:hover {
+    border-color: #e9c5c5;
+    background: #fde9e7;
+    color: #963737;
+}
+
+
+/* =========================================================
+   8. KONDISI BELUM ADA DEPARTEMEN
+   ========================================================= */
+
+.department-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 58px 24px;
+    text-align: center;
+}
+
+.department-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 66px;
+    height: 66px;
+    margin-bottom: 19px;
+    border: 1px solid #e1ebe3;
+    border-radius: 18px;
+    background: #f0f6f1;
+    color: #35654d;
+    font-size: 28px;
+}
+
+.department-empty-state h3 {
+    margin: 0 0 9px;
+    color: #244536;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.department-empty-state p {
+    max-width: 410px;
+    margin: 0 0 23px;
+    color: #819087;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   9. PAGINATION
+   ========================================================= */
+
+.department-pagination {
+    display: flex;
+    justify-content: flex-end;
+    padding: 18px 23px;
+    border-top: 1px solid #edf1ee;
+}
+
+
+/* =========================================================
+   10. INFORMASI TAMBAHAN
+   ========================================================= */
+
+.department-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 14px 17px;
+    border: 1px solid #e4ebe5;
+    border-radius: 9px;
+    background: #f8faf8;
+    color: #718078;
+}
+
+.department-information-icon {
+    flex: 0 0 auto;
+    color: #47735a;
+    font-size: 16px;
+}
+
+.department-information p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   11. RESPONSIVE TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .department-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .department-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .department-table {
+        min-width: 850px;
+    }
+
+}
+
+
+/* =========================================================
+   12. RESPONSIVE MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .department-header h1 {
+        font-size: 23px;
+    }
+
+    .department-header p {
+        font-size: 13px;
+    }
+
+    .department-button {
+        white-space: normal;
+    }
+
+    .department-summary-card {
+        min-height: 105px;
+        padding: 17px;
+    }
+
+    .department-summary-icon {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+    }
+
+    .department-summary-content strong {
+        font-size: 24px;
+    }
+
+    .department-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .department-empty-state {
+        padding: 40px 18px;
+    }
+
+    .department-pagination {
+        padding: 15px;
+    }
+
+}
+
+/* =========================================================
+   FORM TAMBAH DEPARTEMEN
+   File: public/css/admin/departemen.css
+   ========================================================= */
+
+.department-create-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+/* Header halaman */
+
+.department-create-page .department-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.department-create-page .department-header-content {
+    min-width: 0;
+}
+
+.department-create-page .department-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.department-create-page .department-breadcrumb a {
+    color: #176b50;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.department-create-page .department-breadcrumb a:hover {
+    color: #104b39;
+}
+
+.department-create-page .department-page-header h1 {
+    margin: 0 0 9px;
+    color: #173b30;
+    font-size: 28px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.6px;
+}
+
+.department-create-page .department-page-header p {
+    max-width: 650px;
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Tombol */
+
+.department-create-page .department-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    min-height: 43px;
+    padding: 11px 17px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.department-create-page .department-button:hover {
+    transform: translateY(-1px);
+}
+
+.department-create-page .department-button-primary {
+    background: #176b50;
+    border-color: #176b50;
+    color: #ffffff;
+    box-shadow: 0 3px 8px rgba(23, 107, 80, 0.12);
+}
+
+.department-create-page .department-button-primary:hover {
+    background: #11553f;
+    border-color: #11553f;
+    color: #ffffff;
+    box-shadow: 0 5px 12px rgba(23, 107, 80, 0.18);
+}
+
+.department-create-page .department-button-secondary {
+    background: #ffffff;
+    border-color: #dce5e0;
+    color: #42534b;
+}
+
+.department-create-page .department-button-secondary:hover {
+    background: #f5f8f6;
+    border-color: #b8cec2;
+    color: #176b50;
+}
+
+/* Pengantar form */
+
+.department-create-page .department-form-intro {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 20px 22px;
+    background: #f0f7f3;
+    border: 1px solid #dcebe2;
+    border-radius: 12px;
+}
+
+.department-create-page .department-form-intro-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 45px;
+    width: 45px;
+    height: 45px;
+    border-radius: 11px;
+    background: #176b50;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.department-create-page .department-form-intro h2 {
+    margin: 0 0 5px;
+    color: #214a39;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.department-create-page .department-form-intro p {
+    margin: 0;
+    color: #657b6e;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Kartu form */
+
+.department-create-page .department-form-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5ebe7;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 60, 45, 0.035);
+}
+
+.department-create-page .department-form {
+    padding: 30px;
+}
+
+/* Grup input */
+
+.department-create-page .department-form-group {
+    margin-bottom: 25px;
+}
+
+.department-create-page .department-form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #293b32;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.department-create-page .department-required {
+    color: #dc4545;
+    font-weight: 700;
+}
+
+.department-create-page .department-optional {
+    margin-left: 5px;
+    color: #87938b;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Input, select, dan textarea */
+
+.department-create-page .department-form-control {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    background-color: #ffffff;
+    border: 1px solid #d8e1db;
+    border-radius: 9px;
+    outline: none;
+    color: #26372e;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.department-create-page .department-form-control::placeholder {
+    color: #a0aaa3;
+    opacity: 1;
+}
+
+.department-create-page select.department-form-control {
+    cursor: pointer;
+}
+
+.department-create-page .department-form-control:focus {
+    border-color: #328767;
+    box-shadow: 0 0 0 3px rgba(50, 135, 103, 0.12);
+}
+
+.department-create-page .department-form-control.is-invalid {
+    border-color: #dc4545;
+    background-color: #fffafa;
+}
+
+.department-create-page .department-form-control.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220, 69, 69, 0.1);
+}
+
+.department-create-page .department-textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.department-create-page .department-order-input {
+    max-width: 220px;
+}
+
+/* Keterangan input */
+
+.department-create-page .department-field-help {
+    display: block;
+    margin-top: 7px;
+    color: #829087;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.department-create-page .department-field-error {
+    display: block;
+    margin-top: 7px;
+    color: #c83232;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Notifikasi validasi */
+
+.department-create-page .department-alert {
+    margin-bottom: 22px;
+    padding: 16px 19px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.department-create-page .department-alert-danger {
+    background: #fff4f3;
+    border: 1px solid #f2d2cf;
+    color: #9e302b;
+}
+
+.department-create-page .department-alert strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.department-create-page .department-alert ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* Catatan sebelum menyimpan */
+
+.department-create-page .department-form-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 5px;
+    padding: 15px 16px;
+    background: #f7f9f8;
+    border: 1px solid #e6ece8;
+    border-radius: 9px;
+}
+
+.department-create-page .department-note-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 21px;
+    width: 21px;
+    height: 21px;
+    margin-top: 1px;
+    border: 1px solid #7a9e8b;
+    border-radius: 50%;
+    color: #42775c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.department-create-page .department-form-note p {
+    margin: 0;
+    color: #68776d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Tombol aksi form */
+
+.department-create-page .department-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 23px;
+    border-top: 1px solid #edf0ed;
+}
+
+/* Belum ada periode */
+
+.department-create-page .department-empty-period {
+    padding: 48px 25px;
+    text-align: center;
+}
+
+.department-create-page .department-empty-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 18px;
+    background: #fff5df;
+    border: 1px solid #f2e2b9;
+    border-radius: 50%;
+    color: #a87415;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.department-create-page .department-empty-period h3 {
+    margin: 0 0 10px;
+    color: #263c30;
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.department-create-page .department-empty-period p {
+    max-width: 460px;
+    margin: 0 auto 22px;
+    color: #718076;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Tampilan tablet dan ponsel */
+
+@media (max-width: 768px) {
+    .department-create-page .department-page-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .department-create-page .department-page-header h1 {
+        font-size: 24px;
+    }
+
+    .department-create-page .department-page-header > .department-button {
+        align-self: flex-start;
+    }
+
+    .department-create-page .department-form-intro {
+        align-items: flex-start;
+        padding: 17px;
+    }
+
+    .department-create-page .department-form-intro-icon {
+        flex-basis: 39px;
+        width: 39px;
+        height: 39px;
+        font-size: 23px;
+    }
+
+    .department-create-page .department-form {
+        padding: 22px 18px;
+    }
+
+    .department-create-page .department-form-group {
+        margin-bottom: 22px;
+    }
+
+    .department-create-page .department-order-input {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .department-create-page .department-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .department-create-page .department-form-actions .department-button {
+        width: 100%;
+    }
+
+    .department-create-page .department-form-intro {
+        gap: 12px;
+    }
+
+    .department-create-page .department-form-intro h2 {
+        font-size: 14px;
+    }
+
+    .department-create-page .department-form-intro p {
+        font-size: 12px;
+    }
+
+    .department-create-page .department-empty-period {
+        padding: 35px 18px;
+    }
+}
+
+/* =========================================================
+   FORM EDIT DEPARTEMEN
+   File: public/css/admin/departemen.css
+   ========================================================= */
+
+.department-edit-page .department-form-intro {
+    background: #f0f7f3;
+    border-color: #dcebe2;
+}
+
+.department-edit-page .department-form-intro-icon {
+    background: #245c46;
+    font-size: 23px;
+}
+
+.department-edit-page .department-form-card {
+    border-color: #e2e9e4;
+}
+
+.department-edit-page .department-form {
+    padding: 30px;
+}
+
+.department-edit-page .department-form-control {
+    background-color: #ffffff;
+}
+
+.department-edit-page .department-form-control:focus {
+    border-color: #328767;
+    box-shadow: 0 0 0 3px rgba(50, 135, 103, 0.12);
+}
+
+.department-edit-page .department-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 23px;
+    border-top: 1px solid #edf0ed;
+}
+
+.department-edit-page .department-button-primary {
+    background: #176b50;
+    border-color: #176b50;
+    color: #ffffff;
+}
+
+.department-edit-page .department-button-primary:hover {
+    background: #11553f;
+    border-color: #11553f;
+}
+
+.department-edit-page .department-button-secondary {
+    background: #ffffff;
+    border-color: #dce5e0;
+    color: #42534b;
+}
+
+.department-edit-page .department-button-secondary:hover {
+    background: #f5f8f6;
+    border-color: #b8cec2;
+    color: #176b50;
+}
+
+@media (max-width: 768px) {
+    .department-edit-page .department-form {
+        padding: 22px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .department-edit-page .department-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .department-edit-page .department-form-actions .department-button {
+        width: 100%;
+    }
+}

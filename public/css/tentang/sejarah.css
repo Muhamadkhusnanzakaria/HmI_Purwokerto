@@ -1,0 +1,194 @@
+/* ==============================
+   SEJARAH SINGKAT HMI
+============================== */
+
+.about-history {
+    position: relative;
+    padding: 64px 0;
+    overflow: hidden;
+    background: #fcfcfa;
+}
+
+.history-container {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 0.65fr;
+    align-items: center;
+    gap: 24px;
+}
+
+/* KONTEN SEJARAH */
+
+.history-content {
+    min-width: 0;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    color: #087c50;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.history-content h2 {
+    margin-bottom: 14px;
+
+    color: #10251d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 2.3vw, 32px);
+    line-height: 1.12;
+}
+
+.history-content h2 span {
+    display: block;
+}
+
+.history-content p {
+    margin-bottom: 12px;
+
+    color: #626a65;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* TOMBOL */
+
+.history-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    margin-top: 4px;
+    padding: 11px 19px;
+
+    color: #fff;
+    background: #078557;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.history-button:hover {
+    background: #056b46;
+    transform: translateY(-2px);
+}
+
+/* FOTO SEJARAH */
+
+.history-image {
+    min-width: 0;
+    margin: 0;
+}
+
+.history-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.25 / 1;
+    object-fit: cover;
+
+    border-radius: 12px;
+    background: #e7ebe8;
+}
+
+.history-image figcaption {
+    margin-top: 8px;
+
+    color: #737b76;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* KUTIPAN */
+
+.history-quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-width: 0;
+    min-height: 260px;
+    padding: 24px 22px;
+
+    color: #fff;
+    background: linear-gradient(145deg, #07553d, #002d24);
+    border: 1px solid rgba(15, 165, 105, 0.3);
+    border-radius: 12px;
+}
+
+.quote-mark {
+    height: 35px;
+
+    color: #10c98a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.history-quote blockquote {
+    margin: 10px 0 18px;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.quote-source {
+    color: #a9e8ce;
+    font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .history-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+
+    .history-quote {
+        grid-column: 1 / -1;
+        min-height: auto;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .about-history {
+        padding: 42px 0;
+    }
+
+    .history-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .history-content h2 {
+        font-size: 29px;
+    }
+
+    .history-content p {
+        font-size: 13px;
+    }
+
+    .history-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .history-quote {
+        grid-column: auto;
+        padding: 24px;
+    }
+}

@@ -1,0 +1,219 @@
+/* =========================================
+   HERO TENTANG KAMI
+========================================= */
+
+.about-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 480px;
+    overflow: hidden;
+    isolation: isolate;
+    background: #103d2d;
+}
+
+.about-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image: url("/images/tentang/hero-tentang.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    transform: scale(1.01);
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 27, 20, 0.94) 0%,
+            rgba(3, 27, 20, 0.78) 38%,
+            rgba(3, 27, 20, 0.28) 72%,
+            rgba(3, 27, 20, 0.12) 100%
+        );
+}
+
+.about-hero-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 24px 70px;
+    box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.about-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+.about-breadcrumb a {
+    color: #a7e4bd;
+    text-decoration: none;
+}
+
+.about-breadcrumb a:hover {
+    color: #ffffff;
+}
+
+.about-breadcrumb span:nth-child(2) {
+    color: #a7e4bd;
+    font-size: 19px;
+}
+
+/* LABEL */
+
+.about-hero-label {
+    margin-bottom: 14px;
+}
+
+.about-hero-label span {
+    color: #76e0bd;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+/* TITLE */
+
+.about-hero-title {
+    max-width: 800px;
+    margin: 0 0 18px;
+
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -1.2px;
+}
+
+.about-hero-title span {
+    color: #10b981;
+}
+
+/* DESCRIPTION */
+
+.about-hero-description {
+    max-width: 550px;
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* BUTTON */
+
+.about-hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    margin-top: 25px;
+    padding: 12px 20px;
+
+    border-radius: 30px;
+    background: #059669;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.about-hero-button:hover {
+    background: #047857;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.about-hero-button span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 450px;
+    }
+
+    .about-hero-content {
+        padding: 55px 24px;
+    }
+
+    .about-hero-title {
+        font-size: clamp(34px, 6vw, 46px);
+    }
+
+    .about-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(3, 27, 20, 0.92),
+            rgba(3, 27, 20, 0.62)
+        );
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .about-hero {
+        min-height: 430px;
+    }
+
+    .about-hero-content {
+        padding: 45px 20px;
+    }
+
+    .about-breadcrumb {
+        gap: 9px;
+        margin-bottom: 25px;
+        font-size: 12px;
+    }
+
+    .about-hero-title {
+        font-size: 34px;
+        letter-spacing: -0.6px;
+        line-height: 1.18;
+    }
+
+    .about-hero-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .about-hero-background {
+        background-position: 58% center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-hero-button {
+        transition: none;
+    }
+
+    .about-hero-button:hover {
+        transform: none;
+    }
+}

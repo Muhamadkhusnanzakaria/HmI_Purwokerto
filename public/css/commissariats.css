@@ -1,0 +1,394 @@
+/* ========================================
+   COMMISSARIATS SECTION
+======================================== */
+
+.commissariats-section {
+    padding: 100px 24px;
+    background: #ffffff;
+}
+
+.commissariats-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.commissariats-header {
+    max-width: 720px;
+    margin: 0 auto 54px;
+    text-align: center;
+}
+
+.commissariats-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #16845b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.commissariats-header h2 {
+    margin: 0 0 18px;
+    color: #123b2d;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.commissariats-header > p {
+    margin: 0;
+    color: #64756c;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* GRID */
+
+.commissariats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* CARD */
+
+.commissariat-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+
+    background: #ffffff;
+    border: 1px solid #e3ece6;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 28px rgba(18, 59, 45, 0.045);
+
+    transition:
+        transform 250ms ease,
+        box-shadow 250ms ease,
+        border-color 250ms ease;
+}
+
+.commissariat-card:hover {
+    transform: translateY(-7px);
+    border-color: #b9ddc8;
+    box-shadow: 0 20px 42px rgba(18, 59, 45, 0.11);
+}
+
+/* CARD TOP */
+
+.commissariat-card-top {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 180px;
+    padding: 28px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(37, 153, 102, 0.14),
+            transparent 55%
+        ),
+        #f1f7f3;
+}
+
+.commissariat-number {
+    position: absolute;
+    top: 16px;
+    left: 18px;
+
+    color: #7e9b8a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.commissariat-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 104px;
+    height: 104px;
+    padding: 12px;
+
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e3ece6;
+    border-radius: 24px;
+
+    box-shadow: 0 8px 24px rgba(18, 59, 45, 0.08);
+
+    transition: transform 250ms ease;
+}
+
+.commissariat-card:hover .commissariat-logo {
+    transform: scale(1.06) rotate(-2deg);
+}
+
+.commissariat-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.commissariat-logo span {
+    color: #16845b;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+/* CARD BODY */
+
+.commissariat-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 24px;
+}
+
+.commissariat-category {
+    margin-bottom: 10px;
+    color: #16845b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.commissariat-card-body h3 {
+    margin: 0 0 8px;
+    color: #123b2d;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.commissariat-campus {
+    margin: 0 0 16px;
+    color: #16845b;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.commissariat-description {
+    margin: 0 0 24px;
+    color: #64756c;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* PROFILE LINK */
+
+.commissariat-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: auto;
+    padding-top: 16px;
+
+    color: #16845b;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.commissariat-link span {
+    display: inline-block;
+    transition: transform 200ms ease;
+}
+
+.commissariat-link:hover span {
+    transform: translateX(5px);
+}
+
+.commissariat-link:focus-visible,
+.commissariats-contact-button:focus-visible {
+    outline: 3px solid #16845b;
+    outline-offset: 4px;
+}
+
+/* SECTION FOOTER */
+
+.commissariats-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    margin-top: 48px;
+    padding: 28px 32px;
+
+    background: #f1f7f3;
+    border: 1px solid #e3ece6;
+    border-radius: 18px;
+}
+
+.commissariats-footer p {
+    margin: 0;
+    color: #345447;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.commissariats-contact-button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 13px 20px;
+
+    color: #ffffff;
+    background: #176b4c;
+    border: 1px solid #176b4c;
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 200ms ease,
+        transform 200ms ease;
+}
+
+.commissariats-contact-button:hover {
+    transform: translateY(-2px);
+    background: #10573d;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .commissariats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .commissariat-card-top {
+        min-height: 200px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .commissariats-section {
+        padding: 68px 16px;
+    }
+
+    .commissariats-header {
+        margin-bottom: 34px;
+    }
+
+    .commissariats-header > p {
+        font-size: 14px;
+    }
+
+    .commissariats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .commissariat-card {
+        border-radius: 15px;
+    }
+
+    .commissariat-card-top {
+        min-height: 130px;
+        padding: 20px 12px;
+    }
+
+    .commissariat-number {
+        top: 10px;
+        left: 12px;
+        font-size: 10px;
+    }
+
+    .commissariat-logo {
+        width: 76px;
+        height: 76px;
+        padding: 9px;
+        border-radius: 18px;
+    }
+
+    .commissariat-logo span {
+        font-size: 22px;
+    }
+
+    .commissariat-card-body {
+        padding: 15px 13px;
+    }
+
+    .commissariat-category {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .commissariat-card-body h3 {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .commissariat-campus {
+        font-size: 11px;
+    }
+
+    .commissariat-description {
+        margin-bottom: 18px;
+        font-size: 12px;
+        line-height: 1.75;
+    }
+
+    .commissariat-link {
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .commissariats-footer {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+
+        margin-top: 30px;
+        padding: 22px 18px;
+    }
+
+    .commissariats-contact-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .commissariat-card,
+    .commissariat-logo,
+    .commissariat-link span,
+    .commissariats-contact-button {
+        transition: none;
+    }
+
+    .commissariat-card:hover,
+    .commissariat-contact-button:hover {
+        transform: none;
+    }
+
+    .commissariat-card:hover .commissariat-logo {
+        transform: none;
+    }
+}

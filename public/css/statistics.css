@@ -1,0 +1,127 @@
+/* =====================================
+   STATISTICS SECTION
+===================================== */
+
+.statistics-section {
+    position: relative;
+    padding: 30px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            110deg,
+            rgba(0, 43, 31, 0.98),
+            rgba(0, 70, 49, 0.95)
+        );
+    color: #fff;
+}
+
+.statistics-container {
+    width: min(1160px, 92%);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.statistic-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 8px 24px;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statistic-item:first-child {
+    padding-left: 0;
+}
+
+.statistic-item:last-child {
+    padding-right: 0;
+    border-right: none;
+}
+
+.statistic-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+
+    color: #00bd85;
+}
+
+.statistic-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.statistic-content {
+    min-width: 0;
+}
+
+.statistic-content h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.statistic-content p {
+    margin-top: 4px;
+    color: #c3d6cd;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .statistics-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 22px;
+    }
+
+    .statistic-item {
+        padding: 8px 20px;
+    }
+
+    .statistic-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .statistic-item:nth-child(3) {
+        padding-left: 0;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+    .statistics-section {
+        padding: 25px 0;
+    }
+
+    .statistics-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .statistic-item,
+    .statistic-item:first-child,
+    .statistic-item:nth-child(3),
+    .statistic-item:last-child {
+        padding: 8px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .statistic-item:last-child {
+        border-bottom: none;
+    }
+}

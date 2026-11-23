@@ -1,0 +1,196 @@
+/* =========================================
+   GLOBAL ANIMATION SYSTEM
+   HMI CABANG PURWOKERTO DIGITAL HUB
+========================================= */
+
+:root {
+    --motion-fast: 220ms;
+    --motion-normal: 450ms;
+    --motion-slow: 750ms;
+
+    --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Menghindari animasi sebelum JavaScript aktif */
+[data-reveal] {
+    opacity: 1;
+    transform: none;
+}
+
+/* Aktif hanya ketika sistem animasi siap */
+.motion-ready [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+
+    transition:
+        opacity var(--motion-slow) var(--motion-ease),
+        transform var(--motion-slow) var(--motion-ease);
+
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.motion-ready [data-reveal="left"] {
+    transform: translate3d(-32px, 0, 0);
+}
+
+.motion-ready [data-reveal="right"] {
+    transform: translate3d(32px, 0, 0);
+}
+
+.motion-ready [data-reveal="scale"] {
+    transform: scale(0.96);
+}
+
+/* Status setelah elemen terlihat */
+.motion-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Interaksi tombol */
+.about-button,
+button,
+.site-header a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.about-button {
+    transition:
+        background-color var(--motion-normal) var(--motion-ease),
+        color var(--motion-normal) var(--motion-ease),
+        box-shadow var(--motion-normal) var(--motion-ease);
+}
+
+.about-button:hover {
+    box-shadow: 0 8px 22px rgba(0, 128, 87, 0.18);
+}
+
+/* Efek kartu */
+.about-card {
+    transition:
+        transform var(--motion-normal) var(--motion-ease),
+        box-shadow var(--motion-normal) var(--motion-ease),
+        border-color var(--motion-normal) var(--motion-ease);
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 128, 87, 0.18);
+    box-shadow: 0 16px 35px rgba(0, 43, 31, 0.08);
+}
+
+/* Foto */
+.about-image img {
+    transition: transform 800ms var(--motion-ease);
+}
+
+.about-image:hover img {
+    transform: scale(1.045);
+}
+
+/* Menghormati preferensi pengguna */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .motion-ready [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* =========================================
+   STATISTIC COUNTERS
+========================================= */
+
+.statistic-number {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+}
+
+.statistic-number [data-count] {
+    display: inline-block;
+    min-width: 1ch;
+    transition: color 250ms ease;
+}
+
+.statistic-item:hover .statistic-number [data-count] {
+    color: #10b981;
+}
+
+/* =========================================
+   GLOBAL PAGE FADE-IN
+========================================= */
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-fade-in {
+    animation: pageFadeIn 0.7s ease-out both;
+}
+
+/* Hormati pengaturan pengurangan animasi pengguna */
+@media (prefers-reduced-motion: reduce) {
+    .page-fade-in {
+        animation: none;
+    }
+}
+
+/* =========================================
+   SCROLL REVEAL GLOBAL
+========================================= */
+
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(24px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+
+    will-change: opacity, transform;
+}
+
+[data-reveal].is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Variasi arah animasi */
+[data-reveal="left"] {
+    transform: translateX(-24px);
+}
+
+[data-reveal="right"] {
+    transform: translateX(24px);
+}
+
+[data-reveal="left"].is-revealed,
+[data-reveal="right"].is-revealed {
+    transform: translateX(0);
+}
+
+/* Hormati pengaturan pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+

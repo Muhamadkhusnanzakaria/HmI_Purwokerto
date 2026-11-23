@@ -1,0 +1,302 @@
+/* =========================================
+   KAHMI - TENTANG KAHMI
+========================================= */
+
+.kahmi-about {
+    position: relative;
+    padding: 110px 0;
+    background: #f7f8f5;
+    color: #173f32;
+    overflow: hidden;
+}
+
+.kahmi-about-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.kahmi-about-heading {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+    margin-bottom: 65px;
+}
+
+.kahmi-section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    color: #64816f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.kahmi-section-label::before {
+    content: "";
+    width: 30px;
+    height: 2px;
+    background: #b7a16b;
+}
+
+.kahmi-about-heading h2 {
+    margin: 0;
+    color: #153d30;
+    font-size: clamp(36px, 4.5vw, 58px);
+    font-weight: 750;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.kahmi-about-heading h2 span {
+    color: #78917d;
+}
+
+/* Main content */
+
+.kahmi-about-content {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 90px;
+    padding-bottom: 75px;
+    border-bottom: 1px solid #dfe5dc;
+}
+
+.kahmi-about-intro {
+    position: relative;
+    padding-left: 65px;
+}
+
+.kahmi-about-number {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #b7a16b;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.kahmi-about-intro p {
+    margin: 0;
+    color: #254c3e;
+    font-size: clamp(20px, 2.2vw, 27px);
+    font-weight: 550;
+    line-height: 1.65;
+}
+
+.kahmi-about-description > p {
+    margin: 0 0 20px;
+    color: #68776e;
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+/* Highlight note */
+
+.kahmi-about-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 30px;
+    padding: 22px;
+    background: #eaf0e8;
+    border-left: 3px solid #b7a16b;
+}
+
+.kahmi-note-icon {
+    color: #9a834e;
+    font-size: 23px;
+    line-height: 1;
+}
+
+.kahmi-about-note div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.kahmi-about-note strong {
+    color: #214a39;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.kahmi-about-note div span {
+    color: #6e7d71;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Values cards */
+
+.kahmi-about-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    padding-top: 45px;
+}
+
+.kahmi-about-value {
+    position: relative;
+    min-width: 0;
+    padding: 28px 25px 30px;
+    background: #fff;
+    border: 1px solid #e8ebe5;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.kahmi-about-value:hover {
+    transform: translateY(-6px);
+    border-color: #d3ddcf;
+    box-shadow: 0 18px 40px rgba(25, 61, 46, 0.07);
+}
+
+.kahmi-value-index {
+    color: #849486;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.kahmi-value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    margin: 35px 0 22px;
+    color: #e8e9d8;
+    background: #1c4b39;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.kahmi-about-value h3 {
+    margin: 0 0 13px;
+    color: #1c4434;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.kahmi-about-value p {
+    margin: 0;
+    color: #718076;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+    .kahmi-about {
+        padding: 85px 0;
+    }
+
+    .kahmi-about-heading {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 45px;
+    }
+
+    .kahmi-about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-bottom: 55px;
+    }
+
+    .kahmi-about-intro {
+        padding-left: 55px;
+    }
+
+    .kahmi-about-values {
+        gap: 15px;
+    }
+
+    .kahmi-about-value {
+        padding: 24px 18px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .kahmi-about {
+        padding: 70px 0;
+    }
+
+    .kahmi-about-container {
+        width: calc(100% - 36px);
+    }
+
+    .kahmi-about-heading {
+        gap: 20px;
+        margin-bottom: 35px;
+    }
+
+    .kahmi-about-heading h2 {
+        font-size: 36px;
+        letter-spacing: -1.2px;
+    }
+
+    .kahmi-section-label {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    .kahmi-about-content {
+        gap: 30px;
+        padding-bottom: 40px;
+    }
+
+    .kahmi-about-intro {
+        padding-left: 38px;
+    }
+
+    .kahmi-about-intro p {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    .kahmi-about-description > p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .kahmi-about-note {
+        padding: 18px;
+    }
+
+    .kahmi-about-values {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-top: 30px;
+    }
+
+    .kahmi-about-value {
+        padding: 24px;
+    }
+
+    .kahmi-value-icon {
+        margin: 24px 0 17px;
+    }
+
+    .kahmi-about-value h3 {
+        font-size: 19px;
+    }
+
+    .kahmi-about-value p {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,357 @@
+
+/* =========================================
+   HMI DIGITAL HUB — MODERN INSTITUTIONAL HEADER
+========================================= */
+
+.site-header {
+    --header-green: #087b52;
+    --header-dark: #062d22;
+    --header-text: #34443c;
+    --header-muted: #718078;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid #e9eeeb;
+    box-shadow: 0 3px 18px rgba(6, 45, 34, 0.035);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+}
+
+.site-header .navbar {
+    width: min(1320px, 94%);
+    min-height: 82px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+/* BRAND */
+
+.site-header .brand {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: 13px;
+    min-width: 205px;
+    color: var(--header-dark);
+}
+
+.site-header .brand-logo {
+    width: 45px;
+    height: 52px;
+    flex: 0 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-header .brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.site-header .brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.2;
+}
+
+.site-header .brand-name {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: -0.25px;
+    line-height: 1.25;
+}
+
+.site-header .brand-caption {
+    margin-top: 5px;
+    color: var(--header-muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+/* NAVIGATION */
+
+.site-header .nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(13px, 1.45vw, 23px);
+    min-width: 0;
+}
+
+.site-header .nav-menu a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    color: var(--header-text);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.site-header .nav-menu a::after {
+    position: absolute;
+    right: 0;
+    bottom: 2px;
+    left: 0;
+    height: 2px;
+    content: "";
+    background: var(--header-green);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.22s ease;
+}
+
+.site-header .nav-menu a:hover,
+.site-header .nav-menu a.active {
+    color: var(--header-green);
+}
+
+.site-header .nav-menu a:hover::after,
+.site-header .nav-menu a.active::after {
+    transform: scaleX(1);
+}
+
+/* LOGIN BUTTON */
+
+.site-header .login-button {
+    min-height: 43px;
+    padding: 0 19px;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #fff;
+    background: var(--header-green);
+    border: 1px solid var(--header-green);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.site-header .login-button:hover {
+    background: var(--header-dark);
+    border-color: var(--header-dark);
+    box-shadow: 0 5px 14px rgba(6, 45, 34, 0.14);
+    transform: translateY(-1px);
+}
+
+.site-header .login-arrow {
+    font-size: 16px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.site-header .login-button:hover .login-arrow {
+    transform: translateX(3px);
+}
+
+/* MOBILE MENU BUTTON */
+
+.site-header .menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    color: var(--header-dark);
+    background: #fff;
+    border: 1px solid #e5ebe7;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.site-header .menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.site-header .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.site-header .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.site-header .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.site-header a:focus-visible,
+.site-header button:focus-visible {
+    outline: 3px solid rgba(8, 123, 82, 0.3);
+    outline-offset: 4px;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 1100px) {
+    .site-header .navbar {
+        gap: 16px;
+    }
+
+    .site-header .brand {
+        min-width: auto;
+        gap: 10px;
+    }
+
+    .site-header .brand-logo {
+        width: 40px;
+        height: 47px;
+        flex-basis: 40px;
+    }
+
+    .site-header .nav-menu {
+        gap: 12px;
+    }
+
+    .site-header .nav-menu a {
+        font-size: 11px;
+    }
+
+    .site-header .login-button {
+        padding-inline: 14px;
+    }
+}
+
+@media (max-width: 900px) {
+    .site-header .navbar {
+        min-height: 74px;
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .site-header .menu-toggle {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
+    .site-header .nav-menu {
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 3px;
+        max-height: calc(100dvh - 100px);
+        overflow-y: auto;
+        padding: 12px;
+        background: #fff;
+        border: 1px solid #e6ebe7;
+        border-radius: 14px;
+        box-shadow: 0 14px 36px rgba(6, 45, 34, 0.12);
+    }
+
+    .site-header .nav-menu.is-open {
+        display: flex;
+    }
+
+    .site-header .nav-menu a {
+        min-height: 43px;
+        padding: 10px 12px;
+        border-radius: 8px;
+        font-size: 13px;
+        white-space: normal;
+    }
+
+    .site-header .nav-menu a::after {
+        display: none;
+    }
+
+    .site-header .nav-menu a:hover,
+    .site-header .nav-menu a.active {
+        background: #e8f4ee;
+    }
+
+    .site-header .login-button {
+        min-height: 40px;
+        padding-inline: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-header .navbar {
+        width: 92%;
+        min-height: 70px;
+        gap: 10px;
+    }
+
+    .site-header .brand {
+        gap: 8px;
+    }
+
+    .site-header .brand-logo {
+        width: 36px;
+        height: 43px;
+        flex-basis: 36px;
+    }
+
+    .site-header .brand-name {
+        font-size: 11px;
+    }
+
+    .site-header .brand-caption {
+        margin-top: 4px;
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .site-header .login-button {
+        min-height: 38px;
+        padding-inline: 12px;
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .site-header .login-arrow {
+        font-size: 14px;
+    }
+
+    .site-header .menu-toggle {
+        width: 38px;
+        height: 38px;
+        padding: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-header *,
+    .site-header *::before,
+    .site-header *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

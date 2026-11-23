@@ -1,0 +1,297 @@
+/* =========================================
+   PETA SEBARAN KOMISARIAT
+========================================= */
+
+.commissariat-map-section {
+    padding: 44px 0 60px;
+    background: #ffffff;
+    color: #17251e;
+}
+
+.commissariat-map-container {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    align-items: center;
+    gap: 42px;
+
+    width: min(1200px, 92%);
+    margin-inline: auto;
+}
+
+/* BAGIAN INFORMASI */
+
+.commissariat-map-content {
+    max-width: 440px;
+}
+
+.map-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #13885a;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.commissariat-map-content h2 {
+    margin: 0 0 15px;
+
+    color: #17251e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 3.2vw, 39px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.commissariat-map-content h2 span {
+    color: #07895d;
+}
+
+.commissariat-map-content > p {
+    margin-bottom: 22px;
+
+    color: #6b786f;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+/* INFORMASI LOKASI */
+
+.map-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-bottom: 23px;
+    padding: 14px;
+
+    background: #f3f8f4;
+    border: 1px solid #e4eee6;
+    border-radius: 10px;
+}
+
+.map-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+
+    color: #07895d;
+    background: #e0f1e6;
+    border-radius: 9px;
+}
+
+.map-information-icon svg {
+    width: 19px;
+    height: 19px;
+
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.map-information strong,
+.map-information div > span {
+    display: block;
+}
+
+.map-information strong {
+    margin-bottom: 5px;
+
+    color: #294233;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.map-information div > span {
+    color: #718078;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* TOMBOL */
+
+.commissariat-map-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    min-height: 43px;
+    padding: 0 19px;
+
+    color: #ffffff;
+    background: #07895d;
+    border: 1px solid #07895d;
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 750;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.commissariat-map-button:hover {
+    color: #ffffff;
+    background: #066d4b;
+    border-color: #066d4b;
+    transform: translateY(-2px);
+}
+
+.commissariat-map-button span {
+    font-size: 16px;
+}
+
+/* AREA PETA */
+
+.commissariat-map-visual {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+
+    background: #edf4ee;
+    border: 1px solid #e3eae4;
+    border-radius: 13px;
+    box-shadow: 0 8px 28px rgba(20, 50, 30, 0.07);
+}
+
+.commissariat-leaflet-map {
+    width: 100%;
+    height: 350px;
+    background: #edf4ee;
+    z-index: 1;
+}
+
+/* LABEL DI ATAS PETA */
+
+.map-overlay-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 500;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    max-width: calc(100% - 30px);
+    padding: 10px 13px;
+
+    color: #31473a;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(225, 233, 226, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+
+    font-size: 11px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.map-label-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+
+    background: #07895d;
+    border-radius: 50%;
+}
+
+/* CATATAN PETA */
+
+.map-zoom-note {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    z-index: 500;
+
+    max-width: calc(100% - 20px);
+    padding: 7px 10px;
+
+    color: #627067;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 6px;
+
+    font-size: 9px;
+    line-height: 1.5;
+    pointer-events: none;
+}
+
+/* PENYESUAIAN LEAFLET */
+
+.commissariat-leaflet-map .leaflet-control-attribution {
+    font-size: 9px;
+}
+
+.commissariat-leaflet-map .leaflet-control-zoom a {
+    color: #176c4a;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .commissariat-map-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .commissariat-map-content {
+        max-width: 650px;
+    }
+
+    .commissariat-leaflet-map {
+        height: 330px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .commissariat-map-section {
+        padding: 35px 0 42px;
+    }
+
+    .commissariat-map-container {
+        gap: 20px;
+    }
+
+    .commissariat-map-content h2 {
+        font-size: 30px;
+    }
+
+    .commissariat-map-content > p {
+        font-size: 12px;
+    }
+
+    .map-information {
+        padding: 12px;
+    }
+
+    .commissariat-map-button {
+        min-height: 41px;
+        font-size: 11px;
+    }
+
+    .commissariat-leaflet-map {
+        height: 280px;
+    }
+
+    .map-overlay-label {
+        top: 10px;
+        left: 10px;
+        padding: 8px 10px;
+        font-size: 10px;
+    }
+
+    .map-zoom-note {
+        font-size: 8px;
+    }
+}

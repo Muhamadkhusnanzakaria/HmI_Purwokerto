@@ -1,0 +1,339 @@
+/* ========================================
+   ORGANIZATION SECTION
+======================================== */
+
+.organization-section {
+    padding: 100px 24px;
+    background: #f7faf8;
+}
+
+.organization-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* Section Header */
+
+.organization-header {
+    max-width: 700px;
+    margin: 0 auto 56px;
+    text-align: center;
+}
+
+.organization-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #16845b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.organization-header h2 {
+    margin: 0 0 18px;
+    color: #123b2d;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.organization-header p {
+    margin: 0;
+    color: #64756c;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Ketua Umum */
+
+.organization-chairman {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    gap: 42px;
+
+    max-width: 900px;
+    margin: 0 auto 48px;
+    padding: 34px;
+
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5eee8;
+    border-radius: 24px;
+    box-shadow: 0 16px 45px rgba(18, 59, 45, 0.07);
+}
+
+.chairman-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #e6eee8;
+    border-radius: 18px;
+}
+
+.chairman-image img,
+.organization-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.chairman-content {
+    min-width: 0;
+}
+
+.chairman-label {
+    color: #16845b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.chairman-content h3 {
+    margin: 14px 0 8px;
+    color: #123b2d;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.chairman-position {
+    margin: 0 0 20px;
+    color: #16845b;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.chairman-description {
+    margin: 0;
+    color: #64756c;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Pengurus Inti */
+
+.organization-core {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    max-width: 760px;
+    margin: 0 auto 72px;
+}
+
+/* Kartu Pengurus */
+
+.organization-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5eee8;
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(18, 59, 45, 0.04);
+
+    transition:
+        transform 250ms ease,
+        box-shadow 250ms ease,
+        border-color 250ms ease;
+}
+
+.organization-card:hover {
+    transform: translateY(-6px);
+    border-color: #c4e3d1;
+    box-shadow: 0 18px 38px rgba(18, 59, 45, 0.10);
+}
+
+.organization-photo {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #e6eee8;
+}
+
+.organization-photo img {
+    transition: transform 350ms ease;
+}
+
+.organization-card:hover .organization-photo img {
+    transform: scale(1.04);
+}
+
+.organization-card-content {
+    padding: 24px;
+}
+
+.organization-role {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #16845b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.organization-card-content h3 {
+    margin: 0 0 8px;
+    color: #123b2d;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.organization-card-content p {
+    margin: 0;
+    color: #64756c;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Bidang dan Departemen */
+
+.organization-subheading {
+    max-width: 650px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.organization-subheading h3 {
+    margin: 0 0 12px;
+    color: #123b2d;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.organization-subheading p {
+    margin: 0;
+    color: #64756c;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.organization-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.organization-card-small .organization-photo {
+    aspect-ratio: 1 / 1;
+}
+
+.organization-card-small .organization-card-content {
+    padding: 20px;
+}
+
+.organization-card-small .organization-card-content h3 {
+    font-size: 16px;
+}
+
+/* Responsive Tablet */
+
+@media (max-width: 900px) {
+    .organization-section {
+        padding: 80px 20px;
+    }
+
+    .organization-chairman {
+        grid-template-columns: 240px 1fr;
+        gap: 28px;
+        padding: 26px;
+    }
+
+    .organization-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Responsive Mobile */
+
+@media (max-width: 600px) {
+    .organization-section {
+        padding: 64px 16px;
+    }
+
+    .organization-header {
+        margin-bottom: 36px;
+    }
+
+    .organization-header p {
+        font-size: 14px;
+    }
+
+    .organization-chairman {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 32px;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .chairman-image {
+        max-width: 280px;
+        margin: 0 auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .chairman-content {
+        text-align: center;
+    }
+
+    .chairman-description {
+        font-size: 14px;
+    }
+
+    .organization-core {
+        gap: 14px;
+        margin-bottom: 52px;
+    }
+
+    .organization-card {
+        border-radius: 16px;
+    }
+
+    .organization-card-content {
+        padding: 16px;
+    }
+
+    .organization-card-content h3 {
+        font-size: 16px;
+    }
+
+    .organization-card-content p {
+        font-size: 12px;
+    }
+
+    .organization-grid {
+        gap: 14px;
+    }
+
+    .organization-card-small .organization-card-content {
+        padding: 14px;
+    }
+
+    .organization-card-small .organization-card-content h3 {
+        font-size: 14px;
+    }
+
+    .organization-subheading h3 {
+        font-size: 23px;
+    }
+}
+
+/* Kurangi gerakan jika diminta oleh sistem */
+
+@media (prefers-reduced-motion: reduce) {
+    .organization-card,
+    .organization-photo img {
+        transition: none;
+    }
+
+    .organization-card:hover {
+        transform: none;
+    }
+
+    .organization-card:hover .organization-photo img {
+        transform: none;
+    }
+}

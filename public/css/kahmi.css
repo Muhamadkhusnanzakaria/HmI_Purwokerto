@@ -1,0 +1,548 @@
+/* =========================================
+   KAHMI SECTION
+========================================= */
+
+.kahmi-section {
+    position: relative;
+    padding: 100px 0;
+    overflow: hidden;
+    background: #f5f8f5;
+}
+
+.kahmi-container {
+    width: min(1200px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.kahmi-intro {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.kahmi-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    color: #16764b;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.kahmi-eyebrow-line {
+    width: 28px;
+    height: 2px;
+    background: #16764b;
+}
+
+.kahmi-intro h2 {
+    margin: 0 0 20px;
+
+    color: #173c2c;
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 850;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.kahmi-intro h2 span {
+    color: #218354;
+}
+
+.kahmi-intro > p {
+    max-width: 620px;
+    margin: 0 auto 28px;
+
+    color: #68776f;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.kahmi-main-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 22px;
+    border: 1px solid #176b43;
+    border-radius: 7px;
+
+    color: #fff;
+    background: #176b43;
+
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.kahmi-main-button:hover {
+    background: #105535;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   MAIN VISUAL
+========================================= */
+
+.kahmi-visual {
+    position: relative;
+    margin-bottom: 65px;
+}
+
+.kahmi-image {
+    position: relative;
+    height: 470px;
+
+    overflow: hidden;
+    border-radius: 18px;
+    background: #173c2c;
+}
+
+.kahmi-image > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+
+    transition: transform 0.7s ease;
+}
+
+.kahmi-visual:hover .kahmi-image > img {
+    transform: scale(1.035);
+}
+
+.kahmi-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(13, 43, 29, 0.92) 0%,
+        rgba(13, 43, 29, 0.72) 40%,
+        rgba(13, 43, 29, 0.08) 100%
+    );
+}
+
+.kahmi-image-caption {
+    position: absolute;
+    top: 50%;
+    left: 7%;
+
+    width: min(470px, 80%);
+    transform: translateY(-50%);
+}
+
+.kahmi-caption-label {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 13px;
+
+    border: 1px solid rgba(232, 200, 120, 0.65);
+    border-radius: 4px;
+
+    color: #e8c878;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.kahmi-image-caption h3 {
+    margin: 0 0 16px;
+
+    color: #fff;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 850;
+    line-height: 1.25;
+    letter-spacing: -1px;
+}
+
+.kahmi-image-caption p {
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FLOATING CARD
+========================================= */
+
+.kahmi-floating-card {
+    position: absolute;
+    right: 28px;
+    bottom: 28px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 18px 22px;
+    border: 1px solid #e5ece7;
+    border-radius: 10px;
+
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(23, 60, 44, 0.09);
+}
+
+.kahmi-floating-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    border-radius: 8px;
+
+    color: #173c2c;
+    background: #f3e7c8;
+
+    font-size: 24px;
+}
+
+.kahmi-floating-card > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.kahmi-floating-card strong {
+    color: #173c2c;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.kahmi-floating-card > div > span {
+    color: #78857c;
+    font-size: 11px;
+}
+
+/* =========================================
+   PILLARS
+========================================= */
+
+.kahmi-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.kahmi-pillar {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    min-width: 0;
+    padding: 25px 22px;
+
+    border: 1px solid #e2eae4;
+    border-radius: 12px;
+
+    background: #fff;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.kahmi-pillar:hover {
+    transform: translateY(-5px);
+    border-color: #c4dfce;
+    box-shadow: 0 12px 30px rgba(23, 60, 44, 0.06);
+}
+
+.kahmi-pillar-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    border-radius: 8px;
+
+    color: #176b43;
+    background: #edf6f0;
+
+    font-size: 12px;
+    font-weight: 850;
+}
+
+.kahmi-pillar-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.kahmi-pillar-content h3 {
+    margin: 2px 0 10px;
+
+    color: #203d2e;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.kahmi-pillar-content p {
+    margin: 0;
+
+    color: #738078;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.kahmi-pillar-arrow {
+    flex-shrink: 0;
+    color: #218354;
+    font-size: 17px;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.kahmi-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding: 30px 34px;
+
+    border: 1px solid #244d38;
+    border-radius: 12px;
+
+    background: #173c2c;
+}
+
+.kahmi-bottom-text {
+    max-width: 680px;
+}
+
+.kahmi-bottom-label {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: #e8c878;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.kahmi-bottom-text h3 {
+    margin: 0;
+
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.kahmi-bottom-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+
+    padding: 14px 20px;
+    border: 1px solid #e8c878;
+    border-radius: 7px;
+
+    color: #173c2c;
+    background: #e8c878;
+
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.kahmi-bottom-button:hover {
+    background: #f2d995;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .kahmi-section {
+        padding: 80px 0;
+    }
+
+    .kahmi-image {
+        height: 400px;
+    }
+
+    .kahmi-pillars {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .kahmi-pillar {
+        padding: 22px;
+    }
+
+    .kahmi-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .kahmi-section {
+        padding: 64px 0;
+    }
+
+    .kahmi-container {
+        width: calc(100% - 32px);
+    }
+
+    .kahmi-intro {
+        margin-bottom: 35px;
+    }
+
+    .kahmi-intro h2 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .kahmi-intro > p {
+        font-size: 13px;
+    }
+
+    .kahmi-image {
+        height: 370px;
+        border-radius: 12px;
+    }
+
+    .kahmi-image-overlay {
+        background: linear-gradient(
+            0deg,
+            rgba(13, 43, 29, 0.95) 0%,
+            rgba(13, 43, 29, 0.65) 55%,
+            rgba(13, 43, 29, 0.15) 100%
+        );
+    }
+
+    .kahmi-image-caption {
+        top: auto;
+        bottom: 38px;
+        left: 22px;
+
+        width: calc(100% - 44px);
+        transform: none;
+    }
+
+    .kahmi-image-caption h3 {
+        font-size: 29px;
+    }
+
+    .kahmi-image-caption p {
+        font-size: 12px;
+    }
+
+    .kahmi-floating-card {
+        right: 12px;
+        bottom: 16px;
+        left: 12px;
+
+        padding: 14px 16px;
+    }
+
+    .kahmi-floating-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .kahmi-visual {
+        margin-bottom: 55px;
+    }
+
+    .kahmi-pillar {
+        gap: 12px;
+        padding: 18px 16px;
+    }
+
+    .kahmi-pillar-content h3 {
+        font-size: 14px;
+    }
+
+    .kahmi-pillar-content p {
+        font-size: 11px;
+    }
+
+    .kahmi-bottom {
+        padding: 24px 20px;
+    }
+
+    .kahmi-bottom-text h3 {
+        font-size: 19px;
+    }
+
+    .kahmi-bottom-button {
+        padding: 12px 16px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .kahmi-section *,
+    .kahmi-section *::before,
+    .kahmi-section *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* FIX: POSISI KARTU LINTAS GENERASI */
+.kahmi-visual {
+    position: relative;
+}
+
+.kahmi-floating-card {
+    position: absolute !important;
+    top: auto !important;
+    right: 28px !important;
+    bottom: 28px !important;
+    left: auto !important;
+    z-index: 5;
+}
+
+@media (max-width: 600px) {
+    .kahmi-floating-card {
+        top: auto !important;
+        right: 12px !important;
+        bottom: 16px !important;
+        left: 12px !important;
+    }
+}

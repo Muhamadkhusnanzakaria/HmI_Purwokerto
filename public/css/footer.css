@@ -1,0 +1,230 @@
+/* =========================================
+   HMI DIGITAL HUB - FOOTER
+========================================= */
+
+.site-footer {
+    background: #0b2e22;
+    color: #ffffff;
+    font-family: inherit;
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+    padding: 75px 24px 65px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1.25fr;
+    gap: 45px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* BRAND */
+
+.footer-brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-logo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #b6edc7;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.footer-brand-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-brand-name strong {
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.footer-brand-name span {
+    color: #b6edc7;
+    font-size: 12px;
+}
+
+.footer-description {
+    max-width: 340px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.67);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* COLUMNS */
+
+.footer-heading {
+    margin: 4px 0 25px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links a {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 13px;
+    text-decoration: none;
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #b6edc7;
+    transform: translateX(3px);
+}
+
+/* CONTACT */
+
+.footer-contact-description {
+    margin: 0 0 20px;
+    color: rgba(255, 255, 255, 0.67);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 17px;
+}
+
+.footer-contact-label {
+    color: #b6edc7;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.footer-contact-value {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 22px 24px;
+}
+
+.footer-bottom-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-back-home {
+    flex-shrink: 0;
+    color: #b6edc7;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-back-home:hover {
+    color: #ffffff;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 35px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .footer-main {
+        padding: 55px 22px 45px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .footer-heading {
+        margin-bottom: 18px;
+    }
+
+    .footer-links {
+        gap: 13px;
+    }
+
+    .footer-bottom {
+        padding: 22px;
+    }
+
+    .footer-bottom-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+}
+
+/* REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-links a,
+    .footer-back-home {
+        transition: none;
+    }
+
+    .footer-links a:hover {
+        transform: none;
+    }
+}

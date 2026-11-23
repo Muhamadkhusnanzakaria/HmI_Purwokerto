@@ -1,0 +1,229 @@
+/* =========================================
+   NEWS HERO
+========================================= */
+
+.news-hero {
+    position: relative;
+    overflow: hidden;
+    background: #f7f8f5;
+    color: #173c2b;
+    min-height: 440px;
+    isolation: isolate;
+}
+
+.news-hero-bg {
+    position: absolute;
+    z-index: -1;
+    top: -180px;
+    right: -100px;
+    width: 650px;
+    height: 650px;
+    border: 1px solid rgba(23, 60, 43, 0.08);
+    border-radius: 50%;
+}
+
+.news-hero-bg::before,
+.news-hero-bg::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(23, 60, 43, 0.07);
+    border-radius: 50%;
+}
+
+.news-hero-bg::before {
+    inset: 45px;
+}
+
+.news-hero-bg::after {
+    inset: 95px;
+}
+
+.news-hero-container {
+    width: min(1180px, calc(100% - 48px));
+    min-height: 440px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 0 22px;
+    box-sizing: border-box;
+}
+
+.news-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #78857c;
+}
+
+.news-breadcrumb a {
+    color: #526b5c;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.news-breadcrumb a:hover {
+    color: #b58a3a;
+}
+
+.news-breadcrumb-separator {
+    color: #b58a3a;
+}
+
+.news-hero-content {
+    max-width: 750px;
+    padding: 35px 0 45px;
+}
+
+.news-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #92702d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.news-label-line {
+    display: inline-block;
+    width: 32px;
+    height: 2px;
+    background: #b58a3a;
+}
+
+.news-hero-content h1 {
+    margin: 0 0 20px;
+    color: #173c2b;
+    font-size: clamp(38px, 5.2vw, 66px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    font-weight: 750;
+}
+
+.news-hero-content h1 span {
+    color: #b58a3a;
+}
+
+.news-hero-content p {
+    max-width: 620px;
+    margin: 0;
+    color: #68766d;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.news-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 28px;
+    padding: 14px 20px;
+    background: #173c2b;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #173c2b;
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.news-hero-button:hover {
+    background: #b58a3a;
+    border-color: #b58a3a;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.news-button-arrow {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.news-hero-bottom {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #829087;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.news-hero-bottom-line {
+    width: 45px;
+    height: 1px;
+    background: #c9b17b;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+    .news-hero {
+        min-height: 400px;
+    }
+
+    .news-hero-container {
+        width: calc(100% - 40px);
+        min-height: 400px;
+        padding: 24px 0 20px;
+    }
+
+    .news-hero-bg {
+        top: -70px;
+        right: -360px;
+        width: 500px;
+        height: 500px;
+    }
+
+    .news-hero-content {
+        padding: 38px 0;
+    }
+
+    .news-hero-content h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        letter-spacing: -1.5px;
+    }
+
+    .news-hero-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .news-hero-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .news-hero-bottom {
+        gap: 9px;
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .news-hero-bottom-line {
+        width: 20px;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .news-hero-container {
+        width: calc(100% - 32px);
+    }
+
+    .news-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .news-hero-bottom {
+        font-size: 7px;
+    }
+}

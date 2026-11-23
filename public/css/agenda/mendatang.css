@@ -1,0 +1,818 @@
+/* ========================================
+   UPCOMING AGENDA
+======================================== */
+
+.upcoming-agenda {
+    padding: 95px 7%;
+    background: #f7f7f2;
+    color: #173c2d;
+}
+
+.upcoming-agenda-container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.upcoming-agenda-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 42px;
+}
+
+.upcoming-agenda-heading-content {
+    max-width: 760px;
+}
+
+.upcoming-agenda-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    color: #987b36;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.upcoming-agenda-eyebrow span {
+    width: 30px;
+    height: 2px;
+    background: #b99b51;
+}
+
+.upcoming-agenda-heading h2 {
+    margin: 0 0 17px;
+    color: #173c2d;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.upcoming-agenda-heading h2 span {
+    color: #a18748;
+}
+
+.upcoming-agenda-heading p {
+    max-width: 650px;
+    margin: 0;
+    color: #69736d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Counter */
+
+.upcoming-agenda-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-shrink: 0;
+    padding-bottom: 5px;
+}
+
+.upcoming-agenda-counter strong {
+    color: #173c2d;
+    font-size: 44px;
+    line-height: 1;
+}
+
+.upcoming-agenda-counter span {
+    margin-top: 9px;
+    color: #858c85;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* Toolbar */
+
+.upcoming-agenda-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding-bottom: 23px;
+    border-bottom: 1px solid #e2e5dc;
+}
+
+.upcoming-agenda-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.upcoming-agenda-filter {
+    padding: 10px 16px;
+    border: 1px solid #e0e4da;
+    border-radius: 4px;
+    background: transparent;
+    color: #5f6c63;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.upcoming-agenda-filter:hover,
+.upcoming-agenda-filter.active {
+    border-color: #173c2d;
+    background: #173c2d;
+    color: #ffffff;
+}
+
+/* Search */
+
+.upcoming-agenda-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    border: 1px solid #e0e4da;
+    border-radius: 4px;
+    background: #ffffff;
+}
+
+.upcoming-agenda-search > span {
+    color: #7d887e;
+    font-size: 22px;
+}
+
+.upcoming-agenda-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #173c2d;
+    font: inherit;
+    font-size: 12px;
+}
+
+.upcoming-agenda-search:focus-within {
+    border-color: #a18748;
+    box-shadow: 0 0 0 2px rgba(161, 135, 72, 0.1);
+}
+
+/* Grid */
+
+.upcoming-agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.upcoming-agenda-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e6e8df;
+    border-radius: 8px;
+    background: #ffffff;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.upcoming-agenda-card:hover {
+    transform: translateY(-4px);
+    border-color: #d9c17b;
+    box-shadow: 0 14px 35px rgba(20, 50, 35, 0.08);
+}
+
+.upcoming-agenda-card[hidden] {
+    display: none !important;
+}
+
+/* Card top */
+
+.upcoming-agenda-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px 20px 0;
+}
+
+.upcoming-agenda-category {
+    color: #987b36;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.upcoming-agenda-status {
+    padding: 5px 8px;
+    border-radius: 3px;
+    background: #f4f0e3;
+    color: #80682d;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Card body */
+
+.upcoming-agenda-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px 20px;
+}
+
+.upcoming-agenda-date {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eceee8;
+}
+
+.upcoming-agenda-date span {
+    color: #899087;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.upcoming-agenda-date strong {
+    color: #173c2d;
+    font-size: 13px;
+}
+
+.upcoming-agenda-card-body h3 {
+    margin: 0 0 12px;
+    color: #173c2d;
+    font-size: 19px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.upcoming-agenda-card-body > p {
+    margin: 0 0 22px;
+    color: #737d75;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.upcoming-agenda-meta {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 11px;
+    color: #69736d;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.upcoming-agenda-meta > span:first-child {
+    width: 15px;
+    flex-shrink: 0;
+    color: #a18748;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Card footer */
+
+.upcoming-agenda-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding: 16px 20px;
+    border-top: 1px solid #eceee8;
+}
+
+.upcoming-agenda-card-footer > span:first-child {
+    color: #8a9088;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.upcoming-agenda-arrow {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f4f0e3;
+    color: #173c2d;
+    font-size: 16px;
+}
+
+/* Empty state */
+
+.upcoming-agenda-empty {
+    padding: 60px 20px;
+    border: 1px dashed #d5dcd1;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.upcoming-agenda-empty[hidden] {
+    display: none !important;
+}
+
+.upcoming-agenda-empty h3 {
+    margin: 0 0 10px;
+    color: #173c2d;
+    font-size: 21px;
+}
+
+.upcoming-agenda-empty p {
+    color: #737d75;
+    font-size: 13px;
+}
+
+.upcoming-agenda-empty button {
+    margin-top: 12px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 4px;
+    background: #173c2d;
+    color: #ffffff;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Results */
+
+.upcoming-agenda-results {
+    margin-top: 28px;
+    color: #7a847b;
+    font-size: 12px;
+}
+
+.upcoming-agenda-results strong {
+    color: #173c2d;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+    .upcoming-agenda {
+        padding: 80px 5%;
+    }
+
+    .upcoming-agenda-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+    .upcoming-agenda {
+        padding: 65px 20px;
+    }
+
+    .upcoming-agenda-heading {
+        align-items: flex-start;
+    }
+
+    .upcoming-agenda-heading h2 {
+        font-size: 30px;
+    }
+
+    .upcoming-agenda-heading p {
+        font-size: 13px;
+    }
+
+    .upcoming-agenda-counter {
+        display: none;
+    }
+
+    .upcoming-agenda-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+
+    .upcoming-agenda-filter {
+        flex-shrink: 0;
+    }
+
+    .upcoming-agenda-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .upcoming-agenda-card-body h3 {
+        font-size: 18px;
+    }
+}
+
+/* Peningkatan keterbacaan kartu agenda */
+.upcoming-agenda-card {
+    font-size: 25px;
+}
+
+.upcoming-agenda-card-top {
+    gap: 12px;
+    padding: 20px 22px;
+}
+
+.upcoming-agenda-category,
+.upcoming-agenda-status {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.upcoming-agenda-card-body {
+    padding: 22px;
+}
+
+.upcoming-agenda-date > span {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.upcoming-agenda-date > strong {
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+.upcoming-agenda-card-body h3 {
+    font-size: 39px;
+    line-height: 1.35;
+    margin: 20px 0 12px;
+}
+
+.upcoming-agenda-card-body p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.upcoming-agenda-meta {
+    gap: 10px;
+    font-size: 30px;
+    line-height: 1.7;
+    margin-top: 14px;
+}
+
+.upcoming-agenda-card-footer {
+    padding: 18px 22px;
+}
+
+.upcoming-agenda-card-footer a,
+.upcoming-agenda-card-footer > span {
+    font-size: 11px;
+    letter-spacing: .5px;
+}
+
+/* Tetap nyaman dibaca di layar HP */
+@media (max-width: 600px) {
+    .upcoming-agenda-card-body h3 {
+        font-size: 21px;
+    }
+
+    .upcoming-agenda-card-body p {
+        font-size: 14px;
+    }
+
+    .upcoming-agenda-date > strong {
+        font-size: 15px;
+    }
+}
+
+
+/* ===== PERBAIKAN LAYOUT KARTU AGENDA ===== */
+
+.upcoming-agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.upcoming-agenda-card {
+    display: grid;
+    grid-template-columns: minmax(130px, 38%) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    align-items: stretch;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e4e9e2;
+    border-radius: 16px;
+    background: #fff;
+}
+
+/* Gambar mengisi kolom kiri, bukan memanjang ke seluruh halaman */
+.upcoming-agenda-card-image {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    overflow: hidden;
+    background: #edf1ec;
+}
+
+.upcoming-agenda-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Label organisasi dan status tetap berdekatan */
+.upcoming-agenda-card-top {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 18px 0;
+}
+
+/* Detail kegiatan berada di satu kolom yang konsisten */
+.upcoming-agenda-card-body {
+    grid-column: 2;
+    grid-row: 2;
+    min-width: 0;
+    padding: 16px 18px;
+}
+
+.upcoming-agenda-card-body h3 {
+    margin: 16px 0 8px;
+    font-size: 22px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.upcoming-agenda-card-body p {
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.upcoming-agenda-meta {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Footer mengikuti kolom informasi */
+.upcoming-agenda-card-footer {
+    grid-column: 2;
+    grid-row: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 18px;
+    border-top: 1px solid #edf0e9;
+}
+
+/* Tampilan tablet dan HP */
+@media (max-width: 900px) {
+    .upcoming-agenda-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .upcoming-agenda-card {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+    }
+
+    .upcoming-agenda-card-image {
+        grid-column: 1;
+        grid-row: 1;
+        height: 210px;
+        min-height: 0;
+    }
+
+    .upcoming-agenda-card-image img {
+        height: 210px;
+        min-height: 0;
+    }
+
+    .upcoming-agenda-card-top {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 16px 18px 0;
+    }
+
+    .upcoming-agenda-card-body {
+        grid-column: 1;
+        grid-row: 3;
+        padding: 12px 18px 18px;
+    }
+
+    .upcoming-agenda-card-footer {
+        grid-column: 1;
+        grid-row: 4;
+        padding: 14px 18px;
+    }
+
+    .upcoming-agenda-card-body h3 {
+        font-size: 21px;
+    }
+}
+
+
+/* ========================================
+   KARTU AGENDA — POSTER SOSIAL MEDIA
+======================================== */
+
+.upcoming-agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.upcoming-agenda-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e6e8df;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.upcoming-agenda-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(20, 50, 35, .08);
+}
+
+/* Poster ditampilkan utuh tanpa terpotong */
+.upcoming-agenda-card-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 320px;
+    padding: 12px;
+    overflow: hidden;
+    background: #f3f4ef;
+}
+
+.upcoming-agenda-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Informasi organisasi dan status */
+.upcoming-agenda-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 20px 0;
+}
+
+.upcoming-agenda-category {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.upcoming-agenda-status {
+    font-size: 10px;
+}
+
+/* Isi kartu */
+.upcoming-agenda-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.upcoming-agenda-date {
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+}
+
+.upcoming-agenda-date span {
+    font-size: 10px;
+}
+
+.upcoming-agenda-date strong {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.upcoming-agenda-card-body h3 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.upcoming-agenda-card-body > p {
+    margin-bottom: 18px;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.upcoming-agenda-meta {
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.upcoming-agenda-meta > span:first-child {
+    flex-shrink: 0;
+    font-size: 15px;
+}
+
+/* Footer */
+.upcoming-agenda-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding: 16px 20px;
+    border-top: 1px solid #eceee8;
+}
+
+.upcoming-agenda-card-footer a,
+.upcoming-agenda-card-footer > span {
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .upcoming-agenda-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .upcoming-agenda-card-image {
+        height: 300px;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .upcoming-agenda-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .upcoming-agenda-card-image {
+        height: 340px;
+    }
+
+    .upcoming-agenda-card-top {
+        padding: 16px 18px 0;
+    }
+
+    .upcoming-agenda-card-body {
+        padding: 18px;
+    }
+
+    .upcoming-agenda-card-body h3 {
+        font-size: 21px;
+    }
+
+    .upcoming-agenda-meta {
+        font-size: 13px;
+    }
+
+    .upcoming-agenda-card-footer {
+        padding: 15px 18px;
+    }
+}

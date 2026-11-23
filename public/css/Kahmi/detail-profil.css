@@ -1,0 +1,494 @@
+/* =========================================
+   KAHMI - DETAIL PROFIL ALUMNI
+========================================= */
+
+.kahmi-profile-page {
+    padding: 45px 0 100px;
+    background: #f7f8f5;
+    color: #193f31;
+}
+
+.kahmi-profile-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* Breadcrumb */
+
+.kahmi-profile-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 35px;
+    color: #8a958a;
+    font-size: 11px;
+}
+
+.kahmi-profile-breadcrumb a {
+    color: #66806c;
+    text-decoration: none;
+}
+
+.kahmi-profile-breadcrumb a:hover {
+    color: #1d4a36;
+}
+
+.kahmi-profile-breadcrumb span:last-child {
+    color: #315441;
+    font-weight: 700;
+}
+
+/* Profile Header */
+
+.kahmi-profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    background: #fff;
+    border: 1px solid #e5e9e2;
+}
+
+.kahmi-profile-identity {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    min-width: 0;
+}
+
+.kahmi-profile-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 130px;
+    height: 130px;
+    color: #e8dfbd;
+    background: linear-gradient(145deg, #315c43, #173d2d);
+    border: 7px solid #edf1e9;
+    border-radius: 50%;
+}
+
+.kahmi-profile-photo span {
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+.kahmi-profile-label {
+    color: #8a987f;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.kahmi-profile-heading h1 {
+    margin: 13px 0 8px;
+    color: #193f31;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.kahmi-profile-profession {
+    margin: 0;
+    color: #7d8b7d;
+    font-size: 13px;
+}
+
+.kahmi-profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.kahmi-profile-tags span {
+    padding: 7px 11px;
+    color: #4e6b53;
+    background: #edf2e9;
+    font-size: 10px;
+}
+
+.kahmi-profile-header-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.kahmi-profile-status {
+    padding: 8px 11px;
+    color: #8b7d51;
+    background: #f5f1df;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.kahmi-profile-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #315a41;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.kahmi-profile-back span {
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.kahmi-profile-back:hover span {
+    transform: translateX(-4px);
+}
+
+/* Main Layout */
+
+.kahmi-profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    align-items: start;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.kahmi-profile-main {
+    min-width: 0;
+    padding: 38px;
+    background: #fff;
+    border: 1px solid #e5e9e2;
+}
+
+.kahmi-profile-section + .kahmi-profile-section {
+    margin-top: 40px;
+    padding-top: 35px;
+    border-top: 1px solid #e8ece5;
+}
+
+.kahmi-profile-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.kahmi-profile-section-heading > span {
+    color: #b19d68;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.kahmi-profile-section-heading h2 {
+    margin: 0;
+    color: #214735;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+}
+
+.kahmi-profile-section > p {
+    margin: 0 0 17px;
+    color: #748077;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.kahmi-profile-section > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Expertise */
+
+.kahmi-profile-expertise {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.kahmi-profile-expertise span {
+    padding: 11px 14px;
+    color: #3c6248;
+    background: #eef2eb;
+    border: 1px solid #e4eae0;
+    font-size: 11px;
+}
+
+.kahmi-profile-section .kahmi-profile-placeholder-note {
+    margin-top: 18px;
+    color: #9a9f92;
+    font-size: 10px;
+}
+
+/* Experience */
+
+.kahmi-profile-experience {
+    display: flex;
+    gap: 18px;
+    padding: 24px;
+    background: #f8f9f6;
+    border: 1px solid #e8ece5;
+}
+
+.kahmi-experience-marker {
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+    margin-top: 4px;
+    background: #b6a16a;
+    border: 3px solid #e9e1c8;
+    border-radius: 50%;
+    box-sizing: content-box;
+}
+
+.kahmi-experience-label {
+    color: #8d987f;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.kahmi-profile-experience h3 {
+    margin: 12px 0;
+    color: #274c37;
+    font-size: 16px;
+}
+
+.kahmi-profile-experience p {
+    margin: 0;
+    color: #788379;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* Sidebar */
+
+.kahmi-profile-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kahmi-profile-sidebar-card {
+    padding: 28px 25px;
+    background: #fff;
+    border: 1px solid #e5e9e2;
+}
+
+.kahmi-sidebar-eyebrow {
+    color: #89967e;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.kahmi-profile-sidebar-card h3 {
+    margin: 13px 0 25px;
+    color: #214735;
+    font-size: 20px;
+}
+
+.kahmi-profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 15px 0;
+    border-top: 1px solid #e9ece6;
+}
+
+.kahmi-profile-info-item span {
+    color: #8b958a;
+    font-size: 10px;
+}
+
+.kahmi-profile-info-item strong {
+    color: #355541;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.kahmi-profile-sidebar-note {
+    margin: 15px 0 0;
+    color: #90998e;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+/* Collaboration Card */
+
+.kahmi-profile-contact {
+    color: #fff;
+    background: #204a37;
+    border-color: #204a37;
+}
+
+.kahmi-profile-contact .kahmi-sidebar-eyebrow {
+    color: #c8bd8c;
+}
+
+.kahmi-profile-contact h3 {
+    color: #fff;
+}
+
+.kahmi-profile-contact > p {
+    margin: 0;
+    color: #d0dacf;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.kahmi-profile-contact > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 17px;
+    color: #e8ddb3;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Disclaimer */
+
+.kahmi-profile-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 25px;
+    padding: 18px;
+    background: #f1f0e5;
+    border: 1px solid #e8e5d6;
+}
+
+.kahmi-profile-disclaimer > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: #8c7c4c;
+    border: 1px solid #b8a778;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.kahmi-profile-disclaimer p {
+    margin: 0;
+    color: #777a6a;
+    font-size: 10px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+    .kahmi-profile-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .kahmi-profile-header-action {
+        align-items: flex-start;
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .kahmi-profile-layout {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 18px;
+    }
+
+    .kahmi-profile-main {
+        padding: 28px;
+    }
+
+    .kahmi-profile-sidebar-card {
+        padding: 23px 19px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+    .kahmi-profile-page {
+        padding: 30px 0 70px;
+    }
+
+    .kahmi-profile-container {
+        width: calc(100% - 36px);
+    }
+
+    .kahmi-profile-breadcrumb {
+        gap: 7px;
+        margin-bottom: 23px;
+        font-size: 9px;
+    }
+
+    .kahmi-profile-header {
+        padding: 25px 20px;
+    }
+
+    .kahmi-profile-identity {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kahmi-profile-photo {
+        width: 95px;
+        height: 95px;
+    }
+
+    .kahmi-profile-photo span {
+        font-size: 36px;
+    }
+
+    .kahmi-profile-heading h1 {
+        font-size: 30px;
+    }
+
+    .kahmi-profile-header-action {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .kahmi-profile-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 18px;
+    }
+
+    .kahmi-profile-main {
+        padding: 24px 20px;
+    }
+
+    .kahmi-profile-section-heading h2 {
+        font-size: 19px;
+    }
+
+    .kahmi-profile-section > p {
+        font-size: 12px;
+    }
+
+    .kahmi-profile-experience {
+        padding: 18px;
+    }
+
+    .kahmi-profile-sidebar-card {
+        padding: 25px 22px;
+    }
+}
